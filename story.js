@@ -1,1535 +1,236 @@
-const story = {
-  "title": "Die leere Schulbank",
-  "subtitle": "Lotte und Ruth unter der Diktatur",
-  "period": "Berlin · 1933–1939",
-  "role": "Berlin · 1933–1939 · Eine spielbare historische Erzählung",
-  "intro": "In Lottes Schulheft steht ein Satz, den Ruth ihr erklärt hat. Dann bleibt Ruths Bank leer. Als Lotte ihrer Freundin das Heft bringt, merkt sie, wie wenig Ruths Leben in die neuen Reden über „die Jugend“ passt. Bis zum Abschied soll Ruth selbst entscheiden, was von ihr erzählt wird.",
-  "images": [
-    "Schülerinnen und Schüler in einem Klassenzimmer.",
-    "Jugendliche auf einem Sportplatz.",
-    "Ein Geschäft in einer Berliner Straße.",
-    "Eine Familie hört in der Küche Radio.",
-    "Jugendliche vor einem ehemaligen Vereinsraum.",
-    "Mädchen beim Geräteraum am Sportplatz.",
-    "Zwei Schwestern betrachten ein altes Foto.",
-    "Das Geschäft einer Berliner Familie.",
-    "Zwei Freundinnen arbeiten am Ladentisch.",
-    "Ein handgefertigter Kragen bei der Anprobe.",
-    "Lotte bringt Ruth das Schulheft.",
-    "Zwei Freundinnen lesen nebeneinander.",
-    "Eine Verwandte sammelt persönliche Dinge im beschädigten Laden.",
-    "Zwei Freundinnen nehmen am Bahnsteig Abschied."
-  ],
-  "sources": [
-    [
-      "United States Holocaust Memorial Museum",
-      "Holocaust-Enzyklopädie · Kindertransporte",
-      "https://encyclopedia.ushmm.org/content/de/article/kindertransport-1938-1940",
-      ""
-    ],
-    [
-      "Deutsches Historisches Museum",
-      "LeMO · NS-Regime",
-      "https://www.dhm.de/lemo/kapitel/ns-regime",
-      ""
-    ]
-  ],
-  "scenes": {
-    "start-0": {
-      "chapter": 1,
-      "place": "Die leere Bank",
-      "title": "Nach Schulschluss zu Ruth gehen",
-      "art": 0,
-      "text": "Im Laden sortiert Ruth Garn. Sie hat die Hausaufgaben verpasst und will selbst entscheiden, was die Klasse erfährt.",
-      "note": "Der organisierte Boykott jüdischer Geschäfte am 1. April 1933 gehörte zu den frühen Verfolgungsmaßnahmen des NS-Regimes.",
-      "choices": [
-        {
-          "label": "Ihr dein Heft geben",
-          "result": "Ruth schreibt die Aufgaben ab und fragt nach dem nächsten Schultag.",
-          "target": "weg-1"
-        },
-        {
-          "label": "Ihr zuhören",
-          "result": "Sie bittet dich, in der Klasse keine Gerüchte über ihre Familie zu verbreiten.",
-          "target": "weg-1"
-        }
-      ],
-      "recalls": {}
-    },
-    "start-1": {
-      "chapter": 1,
-      "place": "Die leere Bank",
-      "title": "Die Lehrerin nach dem Platz fragen",
-      "art": 0,
-      "text": "Die Lehrerin antwortet ausweichend. Auf dem Pult liegt ein Stapel neuer Rundschreiben.",
-      "note": "Der organisierte Boykott jüdischer Geschäfte am 1. April 1933 gehörte zu den frühen Verfolgungsmaßnahmen des NS-Regimes.",
-      "choices": [
-        {
-          "label": "Nach den Aufgaben für Ruth fragen",
-          "result": "Du kannst deiner Freundin den Stoff bringen, ohne für sie zu sprechen.",
-          "target": "weg-1"
-        },
-        {
-          "label": "Die Antwort ins eigene Heft schreiben",
-          "result": "Dein Eintrag hält fest, dass die Erwachsenen die leere Bank bemerkten.",
-          "target": "weg-1"
-        }
-      ],
-      "recalls": {}
-    },
-    "start": {
-      "chapter": 1,
-      "place": "Berlin",
-      "title": "Die leere Bank",
-      "art": 10,
-      "text": "Berlin, Frühjahr 1933. Du heißt Lotte und bist zwölf. Neben dir bleibt ein Platz frei. Deine Freundin Ruth ist jüdisch. Vor dem Laden ihrer Eltern wurden Kunden eingeschüchtert. Die Lehrerin beginnt den Unterricht, als sei nichts geschehen.",
-      "note": "Der organisierte Boykott jüdischer Geschäfte am 1. April 1933 gehörte zu den frühen Verfolgungsmaßnahmen des NS-Regimes.",
-      "choices": [
-        {
-          "label": "Nach Schulschluss zu Ruth gehen",
-          "result": "",
-          "target": "start-0",
-          "immediate": true
-        },
-        {
-          "label": "Die Lehrerin nach dem Platz fragen",
-          "result": "",
-          "target": "start-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-1-0": {
-      "chapter": 2,
-      "place": "Der Text im Lesebuch",
-      "title": "Die Ausgaben nebeneinanderlegen",
-      "art": 0,
-      "text": "Das Erscheinungsjahr ist verschieden. Ein Blick allein erklärt noch nicht, warum genau dieser Text entfiel.",
-      "note": "Die nationalsozialistische Schulpolitik veränderte Lehrmittel, Lehrpersonal und Unterrichtsinhalte. Ausgrenzung reichte tief in den Schulalltag.",
-      "choices": [
-        {
-          "label": "Die Unterschiede notieren",
-          "result": "Du kannst beschreiben, was sich geändert hat, und die Ursache als offene Frage stehen lassen.",
-          "target": "weg-2"
-        },
-        {
-          "label": "Eine Lehrerin nach dem Wechsel fragen",
-          "result": "Ihre knappe Antwort zeigt, wie eng der Raum für solche Fragen geworden ist.",
-          "target": "weg-2"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-1-1": {
-      "chapter": 2,
-      "place": "Der Text im Lesebuch",
-      "title": "Ruth ihr altes Heft bringen",
-      "art": 0,
-      "text": "Sie interessiert sich vor allem für die Zeichnung. Du kennst inzwischen die meisten Geschichten auswendig.",
-      "note": "Die nationalsozialistische Schulpolitik veränderte Lehrmittel, Lehrpersonal und Unterrichtsinhalte. Ausgrenzung reichte tief in den Schulalltag.",
-      "choices": [
-        {
-          "label": "Eine Geschichte gemeinsam nacherzählen",
-          "result": "Ruth entscheidet, welches Ende ihr in Erinnerung bleibt.",
-          "target": "weg-2"
-        },
-        {
-          "label": "Die Ausgabe datieren",
-          "result": "Ihr könnt später unterscheiden, welches Buch ihr in welchem Jahr verwendet habt.",
-          "target": "weg-2"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-1": {
-      "chapter": 2,
-      "place": "Berlin",
-      "title": "Der Text im Lesebuch",
-      "art": 0,
-      "text": "Am Ende des Schuljahrs bringt die Lehrerin ein anderes Lesebuch. Eine kleine Geschichte fehlt. Im alten Exemplar hat Ruth am Rand eine Blume gezeichnet. Du fragst dich, wer entscheidet, was auf der nächsten Seite steht.",
-      "note": "Die nationalsozialistische Schulpolitik veränderte Lehrmittel, Lehrpersonal und Unterrichtsinhalte. Ausgrenzung reichte tief in den Schulalltag.",
-      "choices": [
-        {
-          "label": "Die Ausgaben nebeneinanderlegen",
-          "result": "",
-          "target": "weg-1-0",
-          "immediate": true
-        },
-        {
-          "label": "Ruth ihr altes Heft bringen",
-          "result": "",
-          "target": "weg-1-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-2-0": {
-      "chapter": 3,
-      "place": "Der freie Nachmittag",
-      "title": "Beim Sportplatz nachfragen",
-      "art": 1,
-      "text": "Eine Gruppenführerin verspricht Ausflüge. Als du Ruth nennst, sagt sie, die Liste sei schon entschieden.",
-      "note": "Die Gleichschaltung schränkte unabhängige Jugendverbände ein. Ausgrenzung jüdischer Jugendlicher gehörte zur rassistischen Politik.",
-      "choices": [
-        {
-          "label": "Die Regeln nachlesen",
-          "result": "In den nächsten Jahren beobachtest du, was hinter den sportlichen Angeboten steht.",
-          "target": "bogen-0-0",
-          "previousTarget": "weg-3"
-        },
-        {
-          "label": "Mit deiner Schwester über den Druck reden",
-          "result": "Sie begleitet dich zum nächsten Gespräch über die Mitgliedschaft.",
-          "target": "bogen-0-0",
-          "previousTarget": "weg-3"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-2-1": {
-      "chapter": 3,
-      "place": "Der freie Nachmittag",
-      "title": "Bei Ruth im Laden bleiben",
-      "art": 1,
-      "text": "Ruth braucht Hilfe beim Sortieren der Bestellungen. Ihre Eltern überlegen, wie lange sie den Laden noch halten können.",
-      "note": "Die Gleichschaltung schränkte unabhängige Jugendverbände ein. Ausgrenzung jüdischer Jugendlicher gehörte zur rassistischen Politik.",
-      "choices": [
-        {
-          "label": "Die Bestellkarten ordnen",
-          "result": "Du erlebst die nächsten Jahre aus der Nähe ihrer Werkbank.",
-          "target": "bogen-1-0",
-          "previousTarget": "weg-6"
-        },
-        {
-          "label": "Ruth bei den Hausaufgaben begleiten",
-          "result": "Ihr vereinbart einen festen Nachmittag, solange es möglich bleibt.",
-          "target": "bogen-1-0",
-          "previousTarget": "weg-6"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-2": {
-      "chapter": 3,
-      "place": "Berlin",
-      "title": "Der freie Nachmittag",
-      "art": 1,
-      "text": "1934. Das alte Jugendheim öffnet nur noch unregelmäßig. Im Verein sollen die Aktivitäten an die nationalsozialistischen Jugendorganisationen angepasst werden. Ruth darf bei vielen Angeboten nicht mehr mitmachen. Deine Schwester näht gerade dein altes Sportzeug aus.",
-      "note": "Die Gleichschaltung schränkte unabhängige Jugendverbände ein. Ausgrenzung jüdischer Jugendlicher gehörte zur rassistischen Politik.",
-      "choices": [
-        {
-          "label": "Beim Sportplatz nachfragen",
-          "result": "",
-          "target": "weg-2-0",
-          "immediate": true
-        },
-        {
-          "label": "Bei Ruth im Laden bleiben",
-          "result": "",
-          "target": "weg-2-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-3-0": {
-      "chapter": 12,
-      "place": "Das Mannschaftsfoto",
-      "title": "Die Bildunterschrift lesen",
-      "art": 1,
-      "text": "Dort steht, die ganze Klasse sei dabei. Du kannst im eigenen Heft genauer festhalten, wen du gesehen hast.",
-      "note": "Sport, Lager und Gemeinschaftserlebnisse dienten in HJ und BDM auch Erziehung, Kontrolle und Propaganda.",
-      "choices": [
-        {
-          "label": "Die fehlenden Plätze beschreiben",
-          "result": "Deine Notiz erzählt etwas, das auf dem Foto unsichtbar bleibt.",
-          "target": "weg-4"
-        },
-        {
-          "label": "Den Ablauf festhalten",
-          "result": "Du erinnerst dich später daran, wie lange für das angeblich spontane Bild geprobt wurde.",
-          "target": "weg-4"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-3-1": {
-      "chapter": 12,
-      "place": "Das Mannschaftsfoto",
-      "title": "Die Schwester auf dem Heimweg fragen",
-      "art": 1,
-      "text": "Sie war vor 1933 in einem anderen Verein. Ihr Foto von damals zeigt auch Ruth.",
-      "note": "Sport, Lager und Gemeinschaftserlebnisse dienten in HJ und BDM auch Erziehung, Kontrolle und Propaganda.",
-      "choices": [
-        {
-          "label": "Die Bilder nebeneinanderlegen",
-          "result": "Der Vergleich macht den Ausschluss sichtbar.",
-          "target": "weg-4"
-        },
-        {
-          "label": "Die Schwester erzählen lassen",
-          "result": "Du erfährst, welche Treffen sie durch die Gleichschaltung verloren hat.",
-          "target": "weg-4"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-3": {
-      "chapter": 12,
-      "place": "Berlin",
-      "title": "Das Mannschaftsfoto",
-      "art": 1,
-      "text": "1935 soll ein neues Mannschaftsfoto entstehen. Seit der Suche nach Ruths altem Bild siehst du genauer hin, wer sich überhaupt vor die Kamera stellen darf. Eine Bildunterschrift ist schon vorbereitet. Auf ihr steht nichts über die Mädchen, die fehlen.",
-      "note": "Sport, Lager und Gemeinschaftserlebnisse dienten in HJ und BDM auch Erziehung, Kontrolle und Propaganda.",
-      "choices": [
-        {
-          "label": "Die Bildunterschrift lesen",
-          "result": "",
-          "target": "weg-3-0",
-          "immediate": true
-        },
-        {
-          "label": "Die Schwester auf dem Heimweg fragen",
-          "result": "",
-          "target": "weg-3-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {
-        "bogen-0-10:0": "Das Original bleibt dort, wo Ruth selbst danach greifen kann.",
-        "bogen-0-10:1": "Zu deiner eigenen Erinnerung kommt ein zweiter, von Ruth erlaubter Ort für das Bild."
-      },
-      "previousText": "1935. Auf dem Sportplatz soll ein Foto entstehen. Die Kinder müssen warten, bis die Aufstellung stimmt. In der Zeitung wird das Bild später wie ein fröhlicher freiwilliger Nachmittag aussehen."
-    },
-    "weg-4-0": {
-      "chapter": 13,
-      "place": "Ein Brief nach Hause",
-      "title": "Den Wortlaut mitbringen",
-      "art": 1,
-      "text": "Vater liest langsam und legt das Blatt neben den Wochenplan. Er möchte unterscheiden, was gefordert und was tatsächlich durchgesetzt wird.",
-      "note": "Das Gesetz vom Dezember 1936 beanspruchte die gesamte deutsche Jugend für die HJ. Die Jugenddienstpflicht wurde 1939 näher geregelt.",
-      "choices": [
-        {
-          "label": "Die Daten notieren",
-          "result": "In deinem Heft bleiben Gesetz und spätere Vorschrift unterscheidbar.",
-          "target": "weg-5"
-        },
-        {
-          "label": "Den Wochenplan vergleichen",
-          "result": "Du siehst, wie wenig freie Zeit nach Schule und Diensten bleibt.",
-          "target": "weg-5"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-4-1": {
-      "chapter": 13,
-      "place": "Ein Brief nach Hause",
-      "title": "Die Mutter vom Nachmittag erzählen lassen",
-      "art": 1,
-      "text": "Sie merkt den Druck daran, dass Nachbarn nach jeder Abwesenheit fragen.",
-      "note": "Das Gesetz vom Dezember 1936 beanspruchte die gesamte deutsche Jugend für die HJ. Die Jugenddienstpflicht wurde 1939 näher geregelt.",
-      "choices": [
-        {
-          "label": "Ihre Beobachtung aufschreiben",
-          "result": "Dein Heft bewahrt ein Beispiel für alltäglichen sozialen Zwang.",
-          "target": "weg-5"
-        },
-        {
-          "label": "Mit ihr den nächsten Nachmittag planen",
-          "result": "Ein Besuch bei der Großmutter wird zwischen die Termine geschoben.",
-          "target": "weg-5"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-4": {
-      "chapter": 13,
-      "place": "Berlin",
-      "title": "Ein Brief nach Hause",
-      "art": 1,
-      "text": "Ein Gesetz von 1936 beansprucht nun die Jugend für den Staat. An der Geschichte eures Vereins kannst du deinem Vater erklären, was das schon vor der vollständigen Dienstpflicht im Alltag bedeutete. Vater fragt nach dem Unterschied zwischen dem neuen Gesetz und dem Druck, den deine Schwester längst auf dem Sportplatz spürt.",
-      "note": "Das Gesetz vom Dezember 1936 beanspruchte die gesamte deutsche Jugend für die HJ. Die Jugenddienstpflicht wurde 1939 näher geregelt.",
-      "choices": [
-        {
-          "label": "Den Wortlaut mitbringen",
-          "result": "",
-          "target": "weg-4-0",
-          "immediate": true
-        },
-        {
-          "label": "Die Mutter vom Nachmittag erzählen lassen",
-          "result": "",
-          "target": "weg-4-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {},
-      "previousText": "1936. Im Gruppenraum wird das neue Gesetz über die Hitlerjugend vorgelesen. Vater fragt, ob jetzt schon alle Kinder zum Dienst gezwungen seien. Der gedruckte Text und die Drohungen im Raum klingen unterschiedlich."
-    },
-    "weg-5-0": {
-      "chapter": 14,
-      "place": "Die fremde Stimme im Radio",
-      "title": "Mit dem Bruder über die Sendung sprechen",
-      "art": 3,
-      "text": "Er erinnert sich vor allem an die Musik. Du fragst nach den Menschen, deren Stimme fehlte.",
-      "note": "Volksempfänger, Presse und öffentliche Veranstaltungen verbreiteten staatlich gelenkte Botschaften. Empfang und Wirkung waren nicht bei allen Menschen gleich.",
-      "choices": [
-        {
-          "label": "Eine Frage im Heft festhalten",
-          "result": "Später kannst du nachlesen, was die Sendung ausgelassen hat.",
-          "target": "weg-9"
-        },
-        {
-          "label": "Die Ankündigung mit der Schule vergleichen",
-          "result": "Die Lehrerin bestätigt nur die Unterrichtszeit, keine der großen Behauptungen.",
-          "target": "weg-9"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-5-1": {
-      "chapter": 14,
-      "place": "Die fremde Stimme im Radio",
-      "title": "Bei der Großmutter zuhören",
-      "art": 3,
-      "text": "Sie erzählt von einer Jugendgruppe, die vor 1933 selbst entschieden hat, wohin sie wanderte.",
-      "note": "Volksempfänger, Presse und öffentliche Veranstaltungen verbreiteten staatlich gelenkte Botschaften. Empfang und Wirkung waren nicht bei allen Menschen gleich.",
-      "choices": [
-        {
-          "label": "Nach einem alten Programm fragen",
-          "result": "Ein vergilbtes Blatt zeigt Ziele, die heute niemand mehr wählen darf.",
-          "target": "weg-9"
-        },
-        {
-          "label": "Ihre Erinnerung datieren",
-          "result": "Aus einer vagen Geschichte wird ein bestimmter Sonntag vor der Diktatur.",
-          "target": "weg-9"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-5": {
-      "chapter": 14,
-      "place": "Berlin",
-      "title": "Die fremde Stimme im Radio",
-      "art": 3,
-      "text": "Im Radio beschreibt ein Funktionär eine angeblich glückliche Jugend. Du kennst ein Bild und eine fehlende Freundin, von denen seine Stimme nichts sagt. Dein Bruder merkt sich die Musik. Du hörst neben dem Lied die Behauptung, alle Jugendlichen hätten denselben Platz.",
-      "note": "Volksempfänger, Presse und öffentliche Veranstaltungen verbreiteten staatlich gelenkte Botschaften. Empfang und Wirkung waren nicht bei allen Menschen gleich.",
-      "choices": [
-        {
-          "label": "Mit dem Bruder über die Sendung sprechen",
-          "result": "",
-          "target": "weg-5-0",
-          "immediate": true
-        },
-        {
-          "label": "Bei der Großmutter zuhören",
-          "result": "",
-          "target": "weg-5-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {
-        "weg-3-0:0": "Deine Notiz erzählt etwas, das auf dem Foto unsichtbar bleibt.",
-        "weg-3-0:1": "Du erinnerst dich später daran, wie lange für das angeblich spontane Bild geprobt wurde.",
-        "weg-3-1:0": "Der Vergleich macht den Ausschluss sichtbar.",
-        "weg-3-1:1": "Du erfährst, welche Treffen sie durch die Gleichschaltung verloren hat."
-      },
-      "previousText": "1937. Nach einer Veranstaltung spricht im Radio ein Funktionär über das Glück der Jugend. Dein Bruder möchte hören, ob die Schule morgen früher endet. Zwischen der Ansprache und eurem Alltag klafft eine Lücke."
-    },
-    "weg-6-0": {
-      "chapter": 12,
-      "place": "Das verlorene Geschäft",
-      "title": "Die angefangene Arbeit ansehen",
-      "art": 2,
-      "text": "Ein bestickter Kragen liegt fast fertig auf dem Tisch. Die Kundin hat ihn nie abgeholt.",
-      "note": "Die Nürnberger Gesetze von 1935 entzogen jüdischen Menschen Rechte. Wirtschaftliche Verdrängung ging mit sozialer Isolation einher.",
-      "choices": [
-        {
-          "label": "Ruth beim Auftrennen helfen",
-          "result": "Aus dem alten Stück wird Material für einen anderen Auftrag.",
-          "target": "weg-7"
-        },
-        {
-          "label": "Das fertige Stück verwahren",
-          "result": "Ruth behält eine Probe ihrer eigenen Arbeit.",
-          "target": "weg-7"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-6-1": {
-      "chapter": 12,
-      "place": "Das verlorene Geschäft",
-      "title": "Die freie Stunde zum Lernen nutzen",
-      "art": 2,
-      "text": "Ruth will rechnen üben. Als Erwachsene möchte sie über ihr eigenes Geld bestimmen können.",
-      "note": "Die Nürnberger Gesetze von 1935 entzogen jüdischen Menschen Rechte. Wirtschaftliche Verdrängung ging mit sozialer Isolation einher.",
-      "choices": [
-        {
-          "label": "Mit ihren eigenen Zahlen rechnen",
-          "result": "Ihr Heft zeigt, wie viel Arbeit in einem kleinen Auftrag steckt.",
-          "target": "weg-7"
-        },
-        {
-          "label": "Zusammen einen Brief formulieren",
-          "result": "Ruth bittet eine Verwandte selbst um eine Einschätzung der Lage.",
-          "target": "weg-7"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-6": {
-      "chapter": 12,
-      "place": "Berlin",
-      "title": "Das verlorene Geschäft",
-      "art": 2,
-      "text": "Der Kragen war erst eine Bestellung. 1935 verlieren Ruths Eltern weitere Kunden. Jetzt zeigt sich, wie aus einzelnen abgesagten Aufträgen eine Gefahr für die ganze Familie wird. Ein langjähriger Kunde möchte nicht mehr auf einer Rechnung des Ladens erscheinen. Auf dem Tisch liegt sein bestellter Stoff.",
-      "note": "Die Nürnberger Gesetze von 1935 entzogen jüdischen Menschen Rechte. Wirtschaftliche Verdrängung ging mit sozialer Isolation einher.",
-      "choices": [
-        {
-          "label": "Die angefangene Arbeit ansehen",
-          "result": "",
-          "target": "weg-6-0",
-          "immediate": true
-        },
-        {
-          "label": "Die freie Stunde zum Lernen nutzen",
-          "result": "",
-          "target": "weg-6-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {
-        "bogen-1-10:0": "Später kann sie erklären, was sie selbst daran geschaffen hat.",
-        "bogen-1-10:1": "Wenn Ruth nach dem Stück fragt, wirst du wissen, welchen Schrank sie meint."
-      },
-      "previousText": "Herbst 1935. Ruths Vater hält ein Rundschreiben in der Hand. Ein langjähriger Kunde will nicht mehr auf der Rechnung erscheinen. Ruth zählt, wie viel Garn schon bezahlt ist und nun liegen bleibt."
-    },
-    "weg-7-0": {
-      "chapter": 13,
-      "place": "Ein Sommer mit Fahnen",
-      "title": "Ruth durch die Straße begleiten",
-      "art": 2,
-      "text": "Ein Besucher fragt, ob das Viertel immer so festlich aussieht. Ruth möchte selbst antworten.",
-      "note": "Das Regime inszenierte die Spiele als weltoffen. Sichtbare Zeichen der Ausgrenzung wurden zeitweise zurückgenommen, die Verfolgung blieb bestehen.",
-      "choices": [
-        {
-          "label": "Ihr Raum lassen",
-          "result": "Sie nennt eine konkrete Veränderung an ihrem eigenen Laden.",
-          "target": "weg-8"
-        },
-        {
-          "label": "Später die Veränderung festhalten",
-          "result": "In eurem Heft bekommt die leere Stelle an der Wand einen Zusammenhang.",
-          "target": "weg-8"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-7-1": {
-      "chapter": 13,
-      "place": "Ein Sommer mit Fahnen",
-      "title": "Im Laden bei den Bestellungen helfen",
-      "art": 2,
-      "text": "Durch die Menge vor dem Fenster kommen nur wenige Menschen herein. Ruth braucht Ruhe zum Arbeiten.",
-      "note": "Das Regime inszenierte die Spiele als weltoffen. Sichtbare Zeichen der Ausgrenzung wurden zeitweise zurückgenommen, die Verfolgung blieb bestehen.",
-      "choices": [
-        {
-          "label": "Den Nachmittag für ihre Arbeit freihalten",
-          "result": "Sie beendet ein Stück, das sie einer Verwandten schenken möchte.",
-          "target": "weg-8"
-        },
-        {
-          "label": "Die Einnahmen gemeinsam zählen",
-          "result": "Auf dem Papier passt der Festschmuck draußen kaum zur Lage der Familie.",
-          "target": "weg-8"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-7": {
-      "chapter": 13,
-      "place": "Berlin",
-      "title": "Ein Sommer mit Fahnen",
-      "art": 2,
-      "text": "1936 stehen mehr Besucher als sonst vor dem Laden. Die Athleten der Olympischen Spiele sind überall im Gespräch. An Ruths tatsächlichen Möglichkeiten, eine eigene Bestellung zu bekommen, ändert der Fahnenschmuck wenig. Ein Besucher hält den Straßenschmuck für den gewöhnlichen Alltag. Ruth zeigt dir, wo vor kurzem noch ein antisemitisches Schild hing.",
-      "note": "Das Regime inszenierte die Spiele als weltoffen. Sichtbare Zeichen der Ausgrenzung wurden zeitweise zurückgenommen, die Verfolgung blieb bestehen.",
-      "choices": [
-        {
-          "label": "Ruth durch die Straße begleiten",
-          "result": "",
-          "target": "weg-7-0",
-          "immediate": true
-        },
-        {
-          "label": "Im Laden bei den Bestellungen helfen",
-          "result": "",
-          "target": "weg-7-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {},
-      "previousText": "1936. Während der Olympischen Spiele sehen Besucher ein geschmücktes Berlin. Ruth zeigt auf die Lücke, wo vorher ein antisemitisches Schild hing. Für ihre Familie sind die Verbote weiter wirksam."
-    },
-    "weg-8-0": {
-      "chapter": 14,
-      "place": "Ein Foto für die Verwandten",
-      "title": "Ruth die Bilder aussuchen lassen",
-      "art": 2,
-      "text": "Auf dem schönsten Foto fehlt ihr kleiner Bruder. Auf dem anderen sehen alle etwas verwackelt aus.",
-      "note": "Emigration war mit Visabestimmungen, Geld, Verlust des Besitzes und Trennungen verbunden. Sie stand nicht allen offen.",
-      "choices": [
-        {
-          "label": "Den Bruder einen Gruß schreiben lassen",
-          "result": "Die Tante bekommt ein Bild und seine eigene Handschrift.",
-          "target": "weg-9"
-        },
-        {
-          "label": "Das vollständige Familienbild nehmen",
-          "result": "Ruth will, dass alle als Familie zu sehen sind.",
-          "target": "weg-9"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-8-1": {
-      "chapter": 14,
-      "place": "Ein Foto für die Verwandten",
-      "title": "Mit der Mutter über die Adresse reden",
-      "art": 2,
-      "text": "Die Mutter hat den letzten Brief der Tante aufbewahrt. Der Straßenname ist schwer lesbar.",
-      "note": "Emigration war mit Visabestimmungen, Geld, Verlust des Besitzes und Trennungen verbunden. Sie stand nicht allen offen.",
-      "choices": [
-        {
-          "label": "Die Adresse gemeinsam entziffern",
-          "result": "Der Umschlag wird in Ruths eigener Schrift fertig.",
-          "target": "weg-9"
-        },
-        {
-          "label": "Den Familienbrief dazulegen",
-          "result": "Die Tante erhält Nachrichten von mehreren Generationen.",
-          "target": "weg-9"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-8": {
-      "chapter": 14,
-      "place": "Berlin",
-      "title": "Ein Foto für die Verwandten",
-      "art": 2,
-      "text": "Die Tante im Ausland soll Ruth und ihre Arbeit auf einem Foto sehen können. Ein Bild wird wichtig, weil ein persönlicher Besuch immer schwerer vorstellbar ist. Für die Tante im Ausland sucht Ruth ein Bild der ganzen Familie. Das Atelier nimmt die Bestellung nicht mehr an.",
-      "note": "Emigration war mit Visabestimmungen, Geld, Verlust des Besitzes und Trennungen verbunden. Sie stand nicht allen offen.",
-      "choices": [
-        {
-          "label": "Ruth die Bilder aussuchen lassen",
-          "result": "",
-          "target": "weg-8-0",
-          "immediate": true
-        },
-        {
-          "label": "Mit der Mutter über die Adresse reden",
-          "result": "",
-          "target": "weg-8-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {
-        "weg-6-0:0": "Aus dem alten Stück wird Material für einen anderen Auftrag.",
-        "weg-6-0:1": "Ruth behält eine Probe ihrer eigenen Arbeit.",
-        "weg-6-1:0": "Ihr Heft zeigt, wie viel Arbeit in einem kleinen Auftrag steckt.",
-        "weg-6-1:1": "Ruth bittet eine Verwandte selbst um eine Einschätzung der Lage."
-      },
-      "previousText": "1937. Ruth möchte ihrer Tante im Ausland ein Familienfoto schicken. Im Atelier darf ihre Familie keinen Termin mehr bekommen. In eurer Küche liegt noch ein älteres Bild."
-    },
-    "weg-9-0": {
-      "chapter": 15,
-      "place": "Nach dem 9. November",
-      "title": "Mit einer erwachsenen Verwandten nach den Sachen sehen",
-      "art": 2,
-      "text": "Im Raum liegt Glas. Ruths Tante kennt den Schrank und entscheidet, was mitgenommen werden kann.",
-      "note": "Beim Novemberpogrom wurden Synagogen, Geschäfte und Wohnungen angegriffen. Jüdische Menschen wurden misshandelt, ermordet und massenhaft verschleppt. Die Gewalt war organisiert.",
-      "choices": [
-        {
-          "label": "Das Heft zurückbringen",
-          "result": "Ruth schlägt die Seite auf, auf der ihr zuletzt gerechnet habt.",
-          "target": "weg-10"
-        },
-        {
-          "label": "Die Tante die Stücke ordnen lassen",
-          "result": "Ruth bekommt die Dinge zurück, die ihrer Familie besonders gehören.",
-          "target": "weg-10"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-9-1": {
-      "chapter": 15,
-      "place": "Nach dem 9. November",
-      "title": "Bei Ruth bleiben",
-      "art": 2,
-      "text": "Sie möchte nicht immer wieder erzählen müssen, was geschehen ist. Auf dem Tisch liegt der Brief ihrer Verwandten.",
-      "note": "Beim Novemberpogrom wurden Synagogen, Geschäfte und Wohnungen angegriffen. Jüdische Menschen wurden misshandelt, ermordet und massenhaft verschleppt. Die Gewalt war organisiert.",
-      "choices": [
-        {
-          "label": "Mit ihr einen Gruß schreiben",
-          "result": "Die Verwandten erfahren von Ruth selbst, wie es ihr geht.",
-          "target": "weg-10"
-        },
-        {
-          "label": "Eine Weile gemeinsam lesen",
-          "result": "Für einen Nachmittag bestimmt Ruth selbst, womit sie sich beschäftigt.",
-          "target": "weg-10"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-9": {
-      "chapter": 15,
-      "place": "Berlin",
-      "title": "Nach dem 9. November",
-      "art": 12,
-      "text": "Die Gewalt im November 1938 erreicht die Straße, in der du Ruths Schulheft abgegeben hast. Jetzt bittet sie dich um Dinge, die zu ihrem eigenen Leben gehören. Die Tante lebt in der Nähe. Bei ihr ist Ruth erreichbar und kann dir selbst sagen, was im beschädigten Laden liegt.",
-      "note": "Beim Novemberpogrom wurden Synagogen, Geschäfte und Wohnungen angegriffen. Jüdische Menschen wurden misshandelt, ermordet und massenhaft verschleppt. Die Gewalt war organisiert.",
-      "choices": [
-        {
-          "label": "Mit einer erwachsenen Verwandten nach den Sachen sehen",
-          "result": "",
-          "target": "weg-9-0",
-          "immediate": true
-        },
-        {
-          "label": "Bei Ruth bleiben",
-          "result": "",
-          "target": "weg-9-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {
-        "weg-2-0:0": "Du hast die Regeln auf dem Sportplatz gelesen. Nun siehst du an einer konkreten Familie, wie weit die staatlich organisierte Verfolgung über ausgeschlossene Freizeit hinausgeht.",
-        "weg-2-0:1": "Deine Schwester weiß, was es heißt, sich früheren Freundinnen nicht mehr öffentlich anschließen zu dürfen. Sie versteht, warum Ruth jetzt selbst entscheiden soll, wer zu ihr kommt.",
-        "weg-2-1:0": "Vom Ordnen der Bestellkarten kennst du den Schrank im Laden. Ruths Tante kennt die Familie und entscheidet mit Ruth über ihre Sachen.",
-        "weg-2-1:1": "Du erkennst Ruths Rechenheft an der geknickten Ecke. Sie konnte dir beim gemeinsamen Lernen vieles erklären, das heute niemand stellvertretend für sie erzählen kann."
-      },
-      "previousText": "1938. Als du zu Ruths Straße kommst, ist das Fenster eingeschlagen. Erwachsene stehen herum. Ruth ist bei ihrer Tante im selben Viertel. Sie bittet um ihr Rechenheft und den Kragen aus der Werkstatt."
-    },
-    "weg-10-0": {
-      "chapter": 16,
-      "place": "Eine Schulmappe bleibt zu Hause",
-      "title": "Ruth nach ihrem Lernwunsch fragen",
-      "art": 0,
-      "text": "Sie möchte Englisch üben. Eine Verwandte hat ein kleines Wörterbuch geschickt.",
-      "note": "Am 15. November 1938 schloss ein Erlass jüdische Schülerinnen und Schüler aus öffentlichen Schulen aus. Bildungsmöglichkeiten wurden stark eingeschränkt.",
-      "choices": [
-        {
-          "label": "Alltagswörter zusammen lesen",
-          "result": "Ruth sucht selbst aus, welche Wörter sie zuerst braucht.",
-          "target": "weg-11"
-        },
-        {
-          "label": "Ihr ein leeres Vokabelheft geben",
-          "result": "Sie kann unabhängig von deinen Besuchen weiterlernen.",
-          "target": "weg-11"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-10-1": {
-      "chapter": 16,
-      "place": "Eine Schulmappe bleibt zu Hause",
-      "title": "Mit Ruths Tante das Material ordnen",
-      "art": 0,
-      "text": "In der Mappe liegen Zeugnisse, ein Foto und ungeordnete Schulblätter. Platz für ein ganzes Leben haben sie nicht.",
-      "note": "Am 15. November 1938 schloss ein Erlass jüdische Schülerinnen und Schüler aus öffentlichen Schulen aus. Bildungsmöglichkeiten wurden stark eingeschränkt.",
-      "choices": [
-        {
-          "label": "Die Zeugnisse beschriften",
-          "result": "Ruth kann später nachweisen, welche Schule sie einmal besucht hat.",
-          "target": "weg-11"
-        },
-        {
-          "label": "Ruth die Auswahl lassen",
-          "result": "Sie entscheidet selbst, welches Stück sie für ihre Erinnerung behält.",
-          "target": "weg-11"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-10-spur": {
-      "chapter": 16,
-      "place": "Eine Schulmappe bleibt zu Hause",
-      "title": "Die beiden alten Lesebücher vergleichen",
-      "art": 0,
-      "text": "Ruth erinnert sich an die fehlende Geschichte. Als du sie darauf ansprichst, möchte sie eine eigene Geschichte schreiben, die mit einer Rechnung im Laden beginnt. Du kannst helfen, aber die Worte gehören ihr.",
-      "note": "Am 15. November 1938 schloss ein Erlass jüdische Schülerinnen und Schüler aus öffentlichen Schulen aus. Bildungsmöglichkeiten wurden stark eingeschränkt.",
-      "choices": [
-        {
-          "label": "Ihr die Seiten binden",
-          "result": "Ruth erhält ein kleines eigenes Heft für die Reisevorbereitung.",
-          "target": "weg-11"
-        },
-        {
-          "label": "Eine von ihr bestimmte Stelle abschreiben",
-          "result": "Mit ihrer Erlaubnis bleibt ein Stück ihrer Erzählung auch bei dir.",
-          "target": "weg-11"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-10": {
-      "chapter": 16,
-      "place": "Berlin",
-      "title": "Eine Schulmappe bleibt zu Hause",
-      "art": 0,
-      "text": "Als öffentliche Schulen für jüdische Kinder geschlossen werden, hat die leere Bank vom Beginn eine neue, staatlich erzwungene Bedeutung. Was Ruth als Nächstes lernt, will sie mitentscheiden. Auf dem Tisch liegen die Schulmappe und ein Wörterbuch. Ruth fragt dich nach einem Nachmittag zum Lernen.",
-      "note": "Am 15. November 1938 schloss ein Erlass jüdische Schülerinnen und Schüler aus öffentlichen Schulen aus. Bildungsmöglichkeiten wurden stark eingeschränkt.",
-      "choices": [
-        {
-          "label": "Ruth nach ihrem Lernwunsch fragen",
-          "result": "",
-          "target": "weg-10-0",
-          "immediate": true
-        },
-        {
-          "label": "Mit Ruths Tante das Material ordnen",
-          "result": "",
-          "target": "weg-10-1",
-          "immediate": true
-        },
-        {
-          "label": "Die beiden alten Lesebücher vergleichen",
-          "result": "",
-          "target": "weg-10-spur",
-          "immediate": true,
-          "requires": "weg-1-0"
-        }
-      ],
-      "recalls": {},
-      "previousText": "Nach dem Novemberpogrom dürfen jüdische Kinder keine öffentlichen deutschen Schulen mehr besuchen. Ruth nimmt ihre Mappe vom Haken. Sie möchte trotzdem lernen und sich auf die Zukunft vorbereiten."
-    },
-    "weg-11-0": {
-      "chapter": 17,
-      "place": "Der Abschied im Frühjahr",
-      "title": "Ihr das alte Schulheft anbieten",
-      "art": 13,
-      "text": "Zwischen den Seiten liegt ein Zettel mit eurer ersten Rechenaufgabe. Ruth lächelt und faltet ihn klein.",
-      "note": "Kindertransporte retteten nach dem Novemberpogrom vor allem jüdische Kinder. Die Trennung von Eltern war oft dauerhaft. Das spätere Schicksal dieser erfundenen Familie bleibt offen.",
-      "choices": [
-        {
-          "label": "Ruth die Seite auswählen lassen",
-          "result": "Nur die kleine Seite kommt mit. Das schwere Heft bleibt bei dir.",
-          "target": "schluss-0"
-        },
-        {
-          "label": "Die nächste freie Seite beschriften",
-          "result": "Ihr schreibt beide denselben Tag auf, in zwei verschiedenen Heften.",
-          "target": "schluss-0"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-11-1": {
-      "chapter": 17,
-      "place": "Der Abschied im Frühjahr",
-      "title": "Eine Adresse vereinbaren",
-      "art": 13,
-      "text": "Ruth kennt ihre endgültige Unterkunft noch nicht. Ihre Tante kann vorläufig Nachrichten entgegennehmen.",
-      "note": "Kindertransporte retteten nach dem Novemberpogrom vor allem jüdische Kinder. Die Trennung von Eltern war oft dauerhaft. Das spätere Schicksal dieser erfundenen Familie bleibt offen.",
-      "choices": [
-        {
-          "label": "Die Anschrift langsam wiederholen",
-          "result": "Beide Familien besitzen dieselbe Abschrift.",
-          "target": "schluss-1"
-        },
-        {
-          "label": "Ruth einen ersten Brief mitgeben",
-          "result": "Sie kann deine Worte lesen, wenn der Zug längst abgefahren ist.",
-          "target": "schluss-1"
-        }
-      ],
-      "recalls": {}
-    },
-    "weg-11": {
-      "chapter": 17,
-      "place": "Berlin",
-      "title": "Der Abschied im Frühjahr",
-      "art": 13,
-      "text": "Ein Platz auf einem Kindertransport ist gefunden. Die Arbeit am Kragen, das alte Bild und ein Heft passen vielleicht in einen Koffer. Die Entscheidung darüber gehört Ruth. Am Fenster des Wagens bleibt gerade noch Zeit für eure letzte Abmachung.",
-      "note": "Kindertransporte retteten nach dem Novemberpogrom vor allem jüdische Kinder. Die Trennung von Eltern war oft dauerhaft. Das spätere Schicksal dieser erfundenen Familie bleibt offen.",
-      "choices": [
-        {
-          "label": "Ihr das alte Schulheft anbieten",
-          "result": "",
-          "target": "weg-11-0",
-          "immediate": true
-        },
-        {
-          "label": "Eine Adresse vereinbaren",
-          "result": "",
-          "target": "weg-11-1",
-          "immediate": true
-        }
-      ],
-      "recalls": {
-        "weg-2-0:0": "In den nächsten Jahren beobachtest du, was hinter den sportlichen Angeboten steht.",
-        "weg-2-0:1": "Sie begleitet dich zum nächsten Gespräch über die Mitgliedschaft.",
-        "weg-2-1:0": "Du erlebst die nächsten Jahre aus der Nähe ihrer Werkbank.",
-        "weg-2-1:1": "Ihr vereinbart einen festen Nachmittag, solange es möglich bleibt."
-      },
-      "previousText": "1939. Für Ruth ist ein Platz auf einem Kindertransport nach Großbritannien gefunden worden. Ihre Eltern bleiben zunächst zurück. Auf dem Bahnsteig ist ein Koffer pro Kind zu sehen. Ruth entscheidet, was sie von dir mitnimmt."
-    },
-    "bogen-0-0": {
-      "chapter": 4,
-      "art": 4,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Der verschwundene Vereinsstempel",
-      "text": "Berlin 1934. An der alten Turnhalle ist das Schild abgeschraubt. Lotte hat Ruth versprochen, ein Foto der früheren Mädchenmannschaft wiederzufinden. Ruth steht darauf als Torhüterin. Das neue Gruppenbild soll so aussehen, als habe es diese Mannschaft nie gegeben.",
-      "choices": [
-        {
-          "label": "Den früheren Gerätewart fragen",
-          "result": "Er erinnert sich an eine Mappe im Schrank der Halle.",
-          "target": "bogen-0-1"
-        },
-        {
-          "label": "In den Unterlagen der Schwester suchen",
-          "result": "Auf einer Einladung steht der Name der Fotografin.",
-          "target": "bogen-0-1"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-1": {
-      "chapter": 5,
-      "art": 4,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Die Schlüssel der Halle",
-      "text": "Der Gerätewart hat heute für eine Stunde Zutritt. Die Fotografin ist zur gleichen Zeit im Nachbarviertel erreichbar. In der Halle könntest du den Originalabzug finden. Im Atelier erfährst du vielleicht, wer außer euch eine Kopie besitzt. Ruth möchte selbst über ihr Bild bestimmen.",
-      "choices": [
-        {
-          "label": "Den Gerätewart begleiten",
-          "result": "Du nimmst die alte Vereinsmappe in Empfang.",
-          "target": "bogen-0-2"
-        },
-        {
-          "label": "Die Fotografin besuchen",
-          "result": "Sie legt ihre frühere Kundenkartei auf die Werkbank.",
-          "target": "bogen-0-5"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-2": {
-      "chapter": 6,
-      "art": 5,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Ein Schrank ohne Schild",
-      "text": "Im Schrank riecht es nach Leder. Hinter den Bällen stecken Bögen mit Turnfolgen. Auf einem steht Ruths Name mit Bleistift. Der Gerätewart will alles in eine Kiste für die neue Gruppe legen. Ein Foto ist noch nicht zu sehen.",
-      "choices": [
-        {
-          "label": "Die Mappe Blatt für Blatt durchgehen",
-          "result": "Zwischen zwei Programmen findest du den Rand eines Fotos.",
-          "target": "bogen-0-3"
-        },
-        {
-          "label": "Nach dem ursprünglichen Album fragen",
-          "result": "Der Gerätewart erinnert sich an ein lose eingelegtes Mannschaftsbild.",
-          "target": "bogen-0-3"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-3": {
-      "chapter": 7,
-      "art": 6,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Der Name am Rand",
-      "text": "Ruth trägt auf dem Bild die Schirmmütze schief. Unter den Mädchen stehen fünf Namen, zwei fehlen. Ein neues Etikett überdeckt den alten Vereinsnamen. Wer das Bild nur flüchtig ansieht, könnte es für eine Aufnahme der neuen Gruppe halten.",
-      "choices": [
-        {
-          "label": "Die alte Beschriftung getrennt abschreiben",
-          "result": "Die Herkunft des Bildes bleibt erhalten, ohne den Abzug zu beschädigen.",
-          "target": "bogen-0-4"
-        },
-        {
-          "label": "Den Gerätewart nach dem Jahr fragen",
-          "result": "Er erinnert sich an den Wettkampf vor Auflösung der alten Gruppe.",
-          "target": "bogen-0-4"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-4": {
-      "chapter": 8,
-      "art": 5,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Ein Bild für die Gruppe?",
-      "text": "Eine Gruppenführerin bemerkt das Foto. Sie möchte es mit einem neuen Titel in den Raum hängen und fragt dich nach den Namen. Du kannst nicht für die Mädchen auf dem Bild zustimmen. Ruth weiß noch nichts von diesem Vorschlag.",
-      "choices": [
-        {
-          "label": "Eine Entscheidung der Abgebildeten erbitten",
-          "result": "Das Foto bleibt vorerst in der Mappe.",
-          "target": "bogen-0-8"
-        },
-        {
-          "label": "Nur auf die frühere Herkunft hinweisen",
-          "result": "Die Gruppenführerin legt den Abzug beiseite, weil er nicht zu ihrem vorgesehenen Titel passt.",
-          "target": "bogen-0-8"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-5": {
-      "chapter": 6,
-      "art": 6,
-      "note": "Ein Foto zeigt eine gewählte Aufstellung und einen Ausschnitt. Bildunterschrift, Entstehungsdatum und spätere Nutzung können seine Aussage verändern.",
-      "place": "Berlin",
-      "title": "Die Schachtel im Atelier",
-      "text": "In der Kartei stehen Termine und Namen von Vereinen. Die Fotografin kann kein Negativ suchen, solange ihr der Monat fehlt. An deinem Vereinszettel ist der Rand eingerissen. Du erinnerst dich an eine Pflanze auf dem Gruppenbild, aber kaum an die Jahreszeit.",
-      "choices": [
-        {
-          "label": "Den damaligen Spielplan heranziehen",
-          "result": "Ein verlegtes Turnier erklärt den ungewöhnlichen Termin im Frühsommer.",
-          "target": "bogen-0-6"
-        },
-        {
-          "label": "Die Fotografin nach dem Aufnahmeort fragen",
-          "result": "Sie erkennt die Backsteinwand eines bestimmten Schulhofs.",
-          "target": "bogen-0-6"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-6": {
-      "chapter": 7,
-      "art": 6,
-      "note": "Ein Foto zeigt eine gewählte Aufstellung und einen Ausschnitt. Bildunterschrift, Entstehungsdatum und spätere Nutzung können seine Aussage verändern.",
-      "place": "Berlin",
-      "title": "Der unverkleinerte Rand",
-      "text": "Auf dem vollständigen Abzug steht links ein weiteres Mädchen, das auf dem gedruckten Vereinsblatt fehlt. Die Fotografin schnitt das Bild für das Format zu. An sich ist das alltäglich. Für Ruth verändert der Rand aber die Erinnerung an ihre Mannschaft.",
-      "choices": [
-        {
-          "label": "Den ganzen Abzug bestellen",
-          "result": "Ruth wird selbst entscheiden können, wie viel vom Bild sie zeigen möchte.",
-          "target": "bogen-0-7"
-        },
-        {
-          "label": "Die beiden Ausschnitte vergleichen",
-          "result": "Die Fotografin erklärt, wo der Bildrand für das Vereinsblatt entstehen musste.",
-          "target": "bogen-0-7"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-7": {
-      "chapter": 8,
-      "art": 6,
-      "note": "Ein Foto zeigt eine gewählte Aufstellung und einen Ausschnitt. Bildunterschrift, Entstehungsdatum und spätere Nutzung können seine Aussage verändern.",
-      "place": "Berlin",
-      "title": "Wer den Abzug bezahlt",
-      "text": "Für einen neuen Abzug braucht die Fotografin Papier und Geld. Lottes Taschengeld reicht knapp. Ein ehemaliges Vereinsmitglied würde gern bezahlen, möchte das Foto aber im neuen Vereinsraum aufhängen. Damit ginge die Entscheidung über das Bild aus Ruths Händen.",
-      "choices": [
-        {
-          "label": "Den kleinen Abzug selbst bezahlen",
-          "result": "Du kannst ihn Ruth bringen, ohne eine öffentliche Ausstellung versprochen zu haben.",
-          "target": "bogen-0-8"
-        },
-        {
-          "label": "Eine Ausleihe mit Rückgabezeit vereinbaren",
-          "result": "Die Fotografin verleiht den vorhandenen Abzug, damit Ruth ihn zuerst sieht.",
-          "target": "bogen-0-8"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-8": {
-      "chapter": 9,
-      "art": 11,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Ruth sieht den Ball",
-      "text": "Im Laden streicht Ruth mit dem Finger über den Ball im Foto. „Da hat Else mir gerade zugespielt.“ Du hattest das Mädchen am Rand nicht gekannt. Ruth spricht über ein Spiel und über eine Freundin; sie möchte nicht nur über Ausschluss befragt werden.",
-      "choices": [
-        {
-          "label": "Ruths eigenen Bildtitel notieren",
-          "result": "Unter der Aufnahme steht erstmals, woran die Torhüterin sich selbst erinnert.",
-          "target": "bogen-0-9"
-        },
-        {
-          "label": "Ihr Zeit mit dem Foto lassen",
-          "result": "Du hörst die Geschichte erst, als Ruth von sich aus den nächsten Satz sagt.",
-          "target": "bogen-0-9"
-        }
-      ],
-      "recalls": {
-        "bogen-0-4:0": "Das Foto bleibt vorerst in der Mappe.",
-        "bogen-0-4:1": "Die Gruppenführerin legt den Abzug beiseite, weil er nicht zu ihrem vorgesehenen Titel passt.",
-        "bogen-0-7:0": "Du kannst ihn Ruth bringen, ohne eine öffentliche Ausstellung versprochen zu haben.",
-        "bogen-0-7:1": "Die Fotografin verleiht den vorhandenen Abzug, damit Ruth ihn zuerst sieht."
-      }
-    },
-    "bogen-0-9": {
-      "chapter": 10,
-      "art": 6,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Das zweite Album",
-      "text": "Die Schwester klebt neue Sportbilder ein. Zwischen ihren Bildern und Ruths Foto liegt gerade ein Jahr. Sie fragt, warum du das alte aufbewahrst. Du möchtest ihr die Veränderung zeigen, ohne Ruth eine Vorführung zuzumuten.",
-      "choices": [
-        {
-          "label": "Die beiden Vereinsnamen vergleichen",
-          "result": "Die Schwester sieht, dass dieselbe Halle zwei verschiedenen Organisationen diente.",
-          "target": "bogen-0-10"
-        },
-        {
-          "label": "Sie bitten, ihre eigene Erinnerung zu schreiben",
-          "result": "Eine zweite Sicht bleibt erhalten. Ruths Worte werden nicht vereinnahmt.",
-          "target": "bogen-0-10"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-0-10": {
-      "chapter": 11,
-      "art": 7,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Berlin",
-      "title": "Der Umschlag im Laden",
-      "text": "Ruth faltet braunes Papier um das Foto. „Wenn ich irgendwann einen Koffer packe, will ich nicht erst suchen.“ Noch weiß niemand, was die nächsten Jahre bringen. Du kannst für diesen einen Umschlag eine Abmachung treffen.",
-      "choices": [
-        {
-          "label": "Ruth den Umschlag lassen",
-          "result": "Das Original bleibt dort, wo Ruth selbst danach greifen kann.",
-          "target": "weg-3"
-        },
-        {
-          "label": "Mit ihrer Erlaubnis eine Kopie im Schulheft aufbewahren",
-          "result": "Zu deiner eigenen Erinnerung kommt ein zweiter, von Ruth erlaubter Ort für das Bild.",
-          "target": "weg-3"
-        }
-      ],
-      "recalls": {}
-    },
-    "ausklang-0": {
-      "chapter": 18,
-      "art": 13,
-      "note": "Die Gleichschaltung von Verbänden und der Ausschluss jüdischer Mitglieder verliefen örtlich und zeitlich unterschiedlich. Der beschriebene Verein ist fiktiv.",
-      "place": "Was Ruth mitnimmt",
-      "title": "Der Name unter der Mannschaft",
-      "text": "Am Bahnsteig fragt Ruth noch einmal nach dem Bild aus der Turnhalle. Auf ihm gehört sie ganz selbstverständlich zur Mannschaft. Auf dem heutigen Bahnsteig muss sie sich von den Eltern trennen. Die Aufnahme kann diese Geschichte tragen, solange Ruth selbst über den Bildtext bestimmt.",
-      "choices": [
-        {
-          "label": "Ruth den Bildtext sprechen lassen",
-          "result": "",
-          "target": "epilog-0-0",
-          "immediateEnd": true
-        },
-        {
-          "label": "Den Umschlag ohne Beschriftung mitgeben",
-          "result": "",
-          "target": "epilog-0-1",
-          "immediateEnd": true
-        }
-      ],
-      "recalls": {
-        "bogen-0-10:0": "Das Original bleibt dort, wo Ruth selbst danach greifen kann.",
-        "bogen-0-10:1": "Zu deiner eigenen Erinnerung kommt ein zweiter, von Ruth erlaubter Ort für das Bild."
-      }
-    },
-    "ausklang-1": {
-      "chapter": 18,
-      "art": 13,
-      "note": "Ein Foto zeigt eine gewählte Aufstellung und einen Ausschnitt. Bildunterschrift, Entstehungsdatum und spätere Nutzung können seine Aussage verändern.",
-      "place": "Was Ruth mitnimmt",
-      "title": "Der ganze Bildrand",
-      "text": "Vor der Abfahrt öffnet Ruth den Umschlag mit dem Atelierbild. Gerade das Mädchen am Rand hatte auf der gekürzten Fassung gefehlt. Im Koffer ist wenig Platz. Die Entscheidung, was bleibt, liegt bei Ruth; du kannst ihr zwei echte Möglichkeiten anbieten.",
-      "choices": [
-        {
-          "label": "Die kleine Kopie im Schulheft aufbewahren",
-          "result": "",
-          "target": "epilog-1-0",
-          "immediateEnd": true
-        },
-        {
-          "label": "Das vollständige Bild für ihren Koffer einschlagen",
-          "result": "",
-          "target": "epilog-1-1",
-          "immediateEnd": true
-        }
-      ],
-      "recalls": {
-        "bogen-0-10:0": "Das Original bleibt dort, wo Ruth selbst danach greifen kann.",
-        "bogen-0-10:1": "Zu deiner eigenen Erinnerung kommt ein zweiter, von Ruth erlaubter Ort für das Bild."
-      }
-    },
-    "bogen-1-0": {
-      "chapter": 4,
-      "art": 7,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Der Kragen im Schaufenster",
-      "text": "Ruth zieht einen angefangenen Kragen aus der Schublade. Es ist ihre erste eigene Bestellung. Die Kundin hat den Abholtermin verstreichen lassen, seit Nachbarn vor dem Laden tuscheln. Ruth möchte herausfinden, ob sie den Auftrag noch fertigstellen soll. Sie bittet dich um Begleitung.",
-      "choices": [
-        {
-          "label": "Das Bestellmaß ansehen",
-          "result": "Im Saum steckt ein Zettel mit zwei verschiedenen Längen.",
-          "target": "bogen-1-1"
-        },
-        {
-          "label": "Ruth fragen, was ihr daran wichtig ist",
-          "result": "Sie will selbst entscheiden können, ob sie ihre Arbeit verkauft oder behält.",
-          "target": "bogen-1-1"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-1": {
-      "chapter": 5,
-      "art": 7,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Die ausbleibende Kundin",
-      "text": "Ruth könnte die Kundin persönlich fragen. Ihre Tante bietet an, stattdessen einen kleinen Mustersatz aus dem Kragen zu machen und anderswo nach Arbeit zu suchen. Ruth schwankt zwischen dem offenen Anspruch und einer neuen Möglichkeit. Sie fragt, wobei du sie unterstützen kannst.",
-      "choices": [
-        {
-          "label": "Mit Ruth nach der Kundin sehen",
-          "result": "Ruth steckt ihren Bestellschein ein und geht selbst voraus.",
-          "target": "bogen-1-2"
-        },
-        {
-          "label": "Bei der Tante einen Mustersatz anlegen",
-          "result": "Die Tante räumt den hellsten Platz am Fenster für die Näharbeit frei.",
-          "target": "bogen-1-5"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-2": {
-      "chapter": 6,
-      "art": 9,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Die fremde Haustür",
-      "text": "Die Kundin lässt euch im Flur warten. Eine Nachbarin hört mit. Ruth hält ihren Auftrag fest und möchte eine klare Antwort, ohne hier zum Gegenstand eines Hausgesprächs zu werden. Du stehst neben ihr, es ist ihre Verhandlung.",
-      "choices": [
-        {
-          "label": "Ruth ein Gespräch ohne Zuhörer ermöglichen",
-          "result": "Die Kundin kommt bis zur Treppe hinunter, wo Ruth ihre Frage selbst stellen kann.",
-          "target": "bogen-1-3"
-        },
-        {
-          "label": "Ruth beim vereinbarten Abholtag beistehen",
-          "result": "Du bestätigst nur den Termin, bei dem du dabei warst.",
-          "target": "bogen-1-3"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-3": {
-      "chapter": 7,
-      "art": 9,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Die stumme Anprobe",
-      "text": "Die Kundin erklärt, der Kragen passe nicht mehr zum Kleid. Vor einem Monat war er genau dafür bestellt. Ruth zeigt ihr zwei angefangene Nähte. Eine Änderung wäre möglich, würde aber einen weiteren Arbeitstag kosten. Die Kundin bietet nur den alten Preis.",
-      "choices": [
-        {
-          "label": "Ruth die Mehrarbeit ausrechnen helfen",
-          "result": "Die Kundin sieht die zusätzliche Zeit und muss über einen neuen Auftrag entscheiden.",
-          "target": "bogen-1-4"
-        },
-        {
-          "label": "Eine klare Absage erbitten",
-          "result": "Ruth gewinnt ihr Stück zurück, statt weiter für eine ungewisse Abholung zu arbeiten.",
-          "target": "bogen-1-4"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-4": {
-      "chapter": 8,
-      "art": 8,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Die Münze auf dem Sims",
-      "text": "Die Kundin legt schließlich eine kleine Münze für das Material hin. Das ist weniger als der Lohn, auf den Ruth gehofft hatte. Sie möchte ihre Arbeit trotzdem nicht verschenken. Draußen fragt sie dich, wie sie das zu Hause erklären soll.",
-      "choices": [
-        {
-          "label": "Die geleisteten Stunden gemeinsam aufschreiben",
-          "result": "Ruth kann ihren Eltern den Unterschied zwischen Material und Arbeit zeigen.",
-          "target": "bogen-1-8"
-        },
-        {
-          "label": "Ruth den Kragen mitnehmen lassen",
-          "result": "Das Werkstück bleibt ein Beleg ihres Könnens für die nächste mögliche Kundschaft.",
-          "target": "bogen-1-8"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-5": {
-      "chapter": 6,
-      "art": 8,
-      "note": "Ruth und ihre Werkstücke sind erfunden. Die Erzählung zeigt den wirtschaftlichen Druck und lässt der Figur ihre eigenen Interessen und Entscheidungen.",
-      "place": "Berlin",
-      "title": "Sechs kleine Stoffstücke",
-      "text": "Die Tante legt sechs ungleiche Stoffstücke auf den Tisch. „Wer hier hereinkommt, soll sehen, was du kannst.“ Ein Mustersatz braucht saubere Beispiele. Ruths Material würde für einen großen Kragen oder mehrere kleine Proben reichen.",
-      "choices": [
-        {
-          "label": "Je eine Naht auf eine Probe setzen",
-          "result": "Aus einem Auftrag werden mehrere erkennbare Arbeitsgänge.",
-          "target": "bogen-1-6"
-        },
-        {
-          "label": "Einen vollständigen kleinen Kragen fertigen",
-          "result": "Eine Kundin kann das fertige Stück später wirklich anprobieren.",
-          "target": "bogen-1-6"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-6": {
-      "chapter": 7,
-      "art": 8,
-      "note": "Ruth und ihre Werkstücke sind erfunden. Die Erzählung zeigt den wirtschaftlichen Druck und lässt der Figur ihre eigenen Interessen und Entscheidungen.",
-      "place": "Berlin",
-      "title": "Die Rechnung der Tante",
-      "text": "Die Tante kennt eine Kundin außerhalb der Straße, doch die Fahrt kostet Geld. Wenn Ruth ihre Proben mitgibt, sieht sie die Reaktion nicht selbst. Wenn sie mitfährt, fehlt sie einen Nachmittag im Laden. Sie möchte auf dem Bestellschein ihren eigenen Namen lesen.",
-      "choices": [
-        {
-          "label": "Ruth eine Fahrt ermöglichen",
-          "result": "Du hilfst im Laden, während sie ihre eigene Arbeit vorstellt.",
-          "target": "bogen-1-7"
-        },
-        {
-          "label": "Die Stücke mit ihren Preisen kennzeichnen",
-          "result": "Die Tante kann das vereinbarte Angebot weitergeben, ohne den Preis zu verändern.",
-          "target": "bogen-1-7"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-7": {
-      "chapter": 8,
-      "art": 9,
-      "note": "Ruth und ihre Werkstücke sind erfunden. Die Erzählung zeigt den wirtschaftlichen Druck und lässt der Figur ihre eigenen Interessen und Entscheidungen.",
-      "place": "Berlin",
-      "title": "Die Antwort auf dünnem Papier",
-      "text": "Eine mögliche Kundin schreibt zurück. Sie nennt Ruths Arbeit „hübsche Kleinigkeiten“ und bietet kaum mehr als das Garn kostet. Die Tante will keinen Auftrag annehmen, der Ruth arm arbeitet. Ruth möchte aber eine Tür offenlassen.",
-      "choices": [
-        {
-          "label": "Nur ein einzelnes bezahltes Probestück anbieten",
-          "result": "Ruth bindet sich nicht an einen ganzen schlecht bezahlten Stapel.",
-          "target": "bogen-1-8"
-        },
-        {
-          "label": "Den tatsächlichen Aufwand dazuschreiben",
-          "result": "Die Kundin erhält eine ruhige Rechnung und kann selbst darauf antworten.",
-          "target": "bogen-1-8"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-8": {
-      "chapter": 9,
-      "art": 11,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Ruths eigene Seite",
-      "text": "Im Rechenheft zwischen euren Aufgaben steht nun eine kleine Kalkulation. Die letzte Zahl bleibt offen. Wie viel ihre Arbeit wert ist, lässt sich an den eingegangenen Münzen allein nicht ablesen. Ein Mitschüler möchte das Heft für die Schule ausleihen.",
-      "choices": [
-        {
-          "label": "Ruth die Seite heraustrennen lassen",
-          "result": "Sie entscheidet selbst, welche Zahlen privat bleiben.",
-          "target": "bogen-1-9"
-        },
-        {
-          "label": "Nur die Schulaufgaben abschreiben",
-          "result": "Der Mitschüler erhält die Aufgabe; die Rechnung bleibt im Laden.",
-          "target": "bogen-1-9"
-        }
-      ],
-      "recalls": {
-        "bogen-1-4:0": "Ruth kann ihren Eltern den Unterschied zwischen Material und Arbeit zeigen.",
-        "bogen-1-4:1": "Das Werkstück bleibt ein Beleg ihres Könnens für die nächste mögliche Kundschaft.",
-        "bogen-1-7:0": "Ruth bindet sich nicht an einen ganzen schlecht bezahlten Stapel.",
-        "bogen-1-7:1": "Die Kundin erhält eine ruhige Rechnung und kann selbst darauf antworten."
-      }
-    },
-    "bogen-1-9": {
-      "chapter": 10,
-      "art": 6,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Das Foto in der Schublade",
-      "text": "Unter dem Heft kommt ein Bild aus der alten Schulzeit zum Vorschein. Ruth lacht über deinen zu großen Ranzen. An der Rückseite klebt eine Ecke vom Bestellzettel. Es ist eine seltene Aufnahme, auf der ihr beide einfach Schülerinnen seid.",
-      "choices": [
-        {
-          "label": "Einen Satz von Ruth dazuschreiben",
-          "result": "Ihre Stimme begleitet das Bild, wenn jemand es später wiederfindet.",
-          "target": "bogen-1-10"
-        },
-        {
-          "label": "Bild und Rechnung getrennt verpacken",
-          "result": "Die Erinnerung an die Freundschaft bekommt ihren eigenen Platz.",
-          "target": "bogen-1-10"
-        }
-      ],
-      "recalls": {}
-    },
-    "bogen-1-10": {
-      "chapter": 11,
-      "art": 9,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Berlin",
-      "title": "Der Kragen ist fertig",
-      "text": "Ruth hat das letzte lose Ende vernäht. Der Kragen ist ein kleines Stück Stoff, an dem tagelange Arbeit hängt. Er wird noch eine Rolle spielen, wenn es den Laden in seiner jetzigen Form nicht mehr gibt. Wem vertraut Ruth seine Geschichte an?",
-      "choices": [
-        {
-          "label": "Ruths Beschreibung bei der Probe lassen",
-          "result": "Später kann sie erklären, was sie selbst daran geschaffen hat.",
-          "target": "weg-6"
-        },
-        {
-          "label": "Mit ihr den Aufbewahrungsort merken",
-          "result": "Wenn Ruth nach dem Stück fragt, wirst du wissen, welchen Schrank sie meint.",
-          "target": "weg-6"
-        }
-      ],
-      "recalls": {}
-    },
-    "ausklang-2": {
-      "chapter": 18,
-      "art": 13,
-      "note": "Jüdische Gewerbetreibende erlebten ab 1933 Boykotte, Diskriminierung und den Verlust von Kundschaft. Die Entrechtung verschärfte sich in den Folgejahren.",
-      "place": "Was Ruth mitnimmt",
-      "title": "Die letzte Anprobe",
-      "text": "Ruth trägt den Kragen nicht am Hals. Er liegt zwischen zwei Schulblättern im Koffer. Die nicht abgeholte Bestellung von damals ist zu etwas geworden, das niemand anders für sie bewerten darf. Vor der Abfahrt möchte sie noch einen Satz dazu sagen.",
-      "choices": [
-        {
-          "label": "Ihre Worte auf einen kleinen Zettel schreiben",
-          "result": "",
-          "target": "epilog-2-0",
-          "immediateEnd": true
-        },
-        {
-          "label": "Ihr den Augenblick ohne Aufzeichnung lassen",
-          "result": "",
-          "target": "epilog-2-1",
-          "immediateEnd": true
-        }
-      ],
-      "recalls": {
-        "bogen-1-10:0": "Später kann sie erklären, was sie selbst daran geschaffen hat.",
-        "bogen-1-10:1": "Wenn Ruth nach dem Stück fragt, wirst du wissen, welchen Schrank sie meint."
-      }
-    },
-    "ausklang-3": {
-      "chapter": 18,
-      "art": 13,
-      "note": "Ruth und ihre Werkstücke sind erfunden. Die Erzählung zeigt den wirtschaftlichen Druck und lässt der Figur ihre eigenen Interessen und Entscheidungen.",
-      "place": "Was Ruth mitnimmt",
-      "title": "Die Probe zwischen den Heften",
-      "text": "Ruths Tante schiebt die kleine Musterkarte auf das Abteilfensterbrett. Die damalige Rechnung war eine Übung in Selbstständigkeit. Jetzt sind die Eltern vom Abschied betroffen und können die Reise nicht einfach mitmachen. Wie soll Lotte Ruths Arbeit in Erinnerung behalten?",
-      "choices": [
-        {
-          "label": "Eine von Ruth freigegebene Probe in Berlin behalten",
-          "result": "",
-          "target": "epilog-3-0",
-          "immediateEnd": true
-        },
-        {
-          "label": "Alle Stücke Ruth mitgeben",
-          "result": "",
-          "target": "epilog-3-1",
-          "immediateEnd": true
-        }
-      ],
-      "recalls": {
-        "bogen-1-10:0": "Später kann sie erklären, was sie selbst daran geschaffen hat.",
-        "bogen-1-10:1": "Wenn Ruth nach dem Stück fragt, wirst du wissen, welchen Schrank sie meint."
-      }
+'use strict';
+
+(() => {
+  const door = 'Das Hoftor';
+  const back = 'Die Rückseite';
+  const margin = 'Neben der Karte';
+  const leaf = (leaf, date, text) => ({leaf, date, text});
+
+  const feb = 'Februar 1933';
+  const may = 'Mai 1936';
+  const nov = '17. November 1938';
+  const emptySeat = leaf(door, nov, 'Heute ist der Bleistift quer über unsere Bank gerollt. Ich warte immer noch auf Ruths Hand.');
+  const jan = 'Januar 1939';
+  const first = {chapter: 1, date: feb, place: 'Berlin · Eine höhere Mädchenschule', image: 'opening'};
+  const middle = {chapter: 2, date: may, place: 'Nach der letzten Stunde', image: 'unfold'};
+  const school = {chapter: 3, date: nov, place: 'In der Schule', image: 'empty'};
+  const kitchen = {...school, place: 'Bei dir zu Hause', image: 'family'};
+  const yard = {...school, place: 'In Ruths Hof', image: 'meeting'};
+  const last = {chapter: 4, date: jan, place: 'Berlin', image: 'ending', ending: true, choices: []};
+
+  // Each response is unlocked by a question Ruth heard in this courtyard.
+  function questions(c) {
+    const options = [];
+    if (!c.has('q-sound')) options.push({id:'q-sound', label:'Was hörst du hier, das mir entgeht?', to:'sound'});
+    if (!c.has('q-paper')) options.push({id:'q-paper', label:'Was steht auf dem Zettel in deiner Tasche?', to:'paper'});
+    if (!c.has('q-help')) options.push({id:'q-help', label:'Soll ich dir morgen die Rechenaufgaben bringen?', to:'help'});
+    if (c.has('ask-list') && !c.has('tell-list')) {
+      options.push({id:'tell-list', label:'Ruth erzählen, was die Lehrerin über das Klassenbuch gesagt hat', to:'told'});
     }
-  },
-  "endings": {
-    "ende-0": {
-      "title": "Zwei Klassenhefte",
-      "text": "Was Lotte auf dem Sportplatz erlebte und was Ruth durch den Ausschluss verlor, steht nun in zwei Heften. Über Ruths weiteres Leben erzählt der Abschied noch nichts."
-    },
-    "ende-1": {
-      "title": "Ein Brief über die Grenze",
-      "text": "Die nächste Adresse ist ungewiss. Zwischen den offiziellen Bildern deiner Jugend und diesem persönlichen Abschied bleibt ein Unterschied, den du bezeugen kannst."
-    },
-    "ende-2": {
-      "title": "Ruths eigene Seite",
-      "text": "Zwischen Rechenaufgaben und Zeichnungen entscheidet Ruth selbst, welche Seite mitreist. In Berlin bleibt eine Freundin zurück, die mehr von ihr kennt als die Verfolgung."
-    },
-    "ende-3": {
-      "title": "Die Anschrift der Tante",
-      "text": "In der Werkstatt fehlt eine Stimme. Dass du noch eine Adresse besitzt, gibt euch eine Möglichkeit zum Schreiben. Es verspricht keine sichere Antwort."
-    },
-    "epilog-0-0": {
-      "title": "Ruths Mannschaft",
-      "text": "Im Umschlag steht ihr Satz über das Spiel. Im Abschied bleibt ein Stück ihrer eigenen Geschichte erhalten, dessen Sinn kein Funktionär festlegt."
-    },
-    "epilog-0-1": {
-      "title": "Ein Bild für später",
-      "text": "Ruth kann in Großbritannien selbst erzählen, wer auf dem Foto steht und wann sie darüber sprechen möchte. Lotte bleibt ihre Freundin über eine ungewisse Entfernung."
-    },
-    "epilog-1-0": {
-      "title": "Das zweite Album",
-      "text": "Ruth reist mit ihrem ausgewählten Bildteil. Lotte bewahrt den anderen mit ihrer Erlaubnis. Beide Mädchen kennen die Geschichte des ganzen Bildes."
-    },
-    "epilog-1-1": {
-      "title": "Der ungekürzte Abzug",
-      "text": "Ruth nimmt alle Mädchen der früheren Mannschaft mit. Im Heft in Berlin steht nur der Tag der Übergabe. Niemand kann daraus ableiten, wie es ihr nach der Reise ergehen wird."
-    },
-    "epilog-2-0": {
-      "title": "Der eigene Preis",
-      "text": "Ruth steckt ihre Beschreibung zum Kragen. Im Koffer reist ein Beispiel ihrer Arbeit, das mehr über sie sagt als die Geschichte einer ausgebliebenen Zahlung."
-    },
-    "epilog-2-1": {
-      "title": "Der Kragen im Koffer",
-      "text": "Lotte erinnert sich an die Stunden im Laden. Ruth behält ihre Worte für sich und entscheidet später selbst, wem sie das Stück zeigt."
-    },
-    "epilog-3-0": {
-      "title": "Das kleine Muster",
-      "text": "Wenn Lotte später von Ruth spricht, kann sie von einer bestimmten Arbeit erzählen. Die Probe belegt weder eine glückliche Ankunft noch die Rückkehr der Familie."
-    },
-    "epilog-3-1": {
-      "title": "Ruths Mustermappe",
-      "text": "Die Tante bindet das Band zu. Ruth nimmt ihre eigenen Fähigkeiten mit in eine ungewisse Zukunft, neben dem Brief und dem Abschied von ihren Eltern."
-    }
-  },
-  "afterword": {},
-  "color": "#4d555e",
-  "foil": "#d7bca0",
-  "chapters": 18,
-  "endingRouteScene": "weg-2-1",
-  "endArt": 13,
-  "theme": "Was Ruth mitnimmt",
-  "goal": "Ruths eigene Arbeit und ihre Erinnerungen bis zum Abschied in ihren Händen lassen.",
-  "coverArt": 10,
-  "acts": [
-    "Ruths leere Bank",
-    "Das verschwundene Mannschaftsbild",
-    "Ruths erster Auftrag",
-    "Eine Freundschaft unter Druck",
-    "Was Ruth behalten kann",
-    "Der Abschied"
-  ],
-  "routeEndings": {
-    "bogen-0-2": "ausklang-0",
-    "bogen-0-5": "ausklang-1",
-    "bogen-1-2": "ausklang-2",
-    "bogen-1-5": "ausklang-3"
+    options.push({id:'leave-talk', label:'Mit Ruth besprechen, was aus dem Heft wird', to:'arrange'});
+    return options;
   }
-};
+
+  window.book = {start:'start', scenes:{
+    start: {
+      ...first, title:'Das Tor hat zwei Stimmen',
+      paragraphs:[
+        'Ruth hat die Nase fast auf der Bank. Unter ihrem Ärmel knistert das Blatt, das ihr eben zu einem Heft gefaltet habt. Vom Hof her schlägt das Tor. Du malst einen dicken Punkt.',
+        '„Ein Punkt, {name}? Dann könnte es genauso gut eine Kartoffel sein.“ Ruth nimmt deinen Bleistift und schlägt mit dem Holz gegen die Bank. Tock. Mit dem Fingernagel setzt sie ein leises Tick dahinter. Draußen geht das Tor noch einmal. Genau so klingt es.',
+        'Ihr seid elf. Bis zum Sommer wollt ihr eine Karte zeichnen, mit der man sich im Viertel bei geschlossenen Augen auskennt. Ruth hört sogar, ob jemand beim Bäcker den Laden betritt oder verlässt. Aber eine lesbare Karte kriegt sie allein kaum hin. „Das Tor liegt bei dir mitten im Rinnstein“, sagst du. Jetzt will keine von euch den Bleistift loslassen.'
+      ],
+      prompt:'Wie soll das Tor ins Heft?',
+      choices:[
+        {id:'two-strokes', label:'Zwei Striche für die beiden Schläge vorschlagen', to:'fold',
+          entry:leaf(door,feb,'Zwei Striche am Schultor. Der erste ist dick, der zweite dünn. Ruth hat beide Schläge gehört. Den Ort habe ich eingezeichnet.')},
+        {id:'word-gate', label:'Auf dem Wort „Tor“ neben dem Punkt bestehen', to:'fold',
+          entry:leaf(door,feb,'Ein Punkt mit dem Wort „Tor“. Daneben hat Ruth klein „tock tick“ geschrieben. Ich habe das Tor vom Rinnstein zurück an den Hof gerückt.')}
+      ]
+    },
+    fold: {
+      ...first, image:'notebook', title:'Einmal quer, einmal längs',
+      paragraphs:c=>[
+        c.has('two-strokes') ? 'Du ziehst zwei Striche. Ruth dreht das Blatt und setzt den dünnen Strich näher an den dicken. „Sonst ist der Mensch ja schon bis nach Hause gelaufen, ehe der Riegel fällt.“ Diesmal müsst ihr beide lachen.' : '„Wer zum ersten Mal hier ist, muss doch wissen, dass das ein Tor ist“, sagst du. Ruth liest das Wort kopfstehend. „Gut. Das Wort ist fürs Auge. Das hier ist fürs Ohr.“ Sie schreibt „tock tick“ daneben.',
+        'Ruth legt deinen Bleistift in den Falz. Genau da passt er hin. Sie hält dir das Päckchen hin. „Du hast die größere Tasche. Ich hab die besseren Ohren.“ Morgen, beschließt ihr, ist die Bäckerglocke dran.'
+      ],
+      choices:[{id:'pocket',label:'Das Heft in die Manteltasche stecken',to:'unfold'}]
+    },
+    unfold: {
+      ...middle, title:'„Darf ich mal?“',
+      paragraphs:[
+        'Die Bäckerglocke ist längst eingetragen. Auch der Milchwagen und das Fallrohr, in dem es nach einem Schauer noch minutenlang gluckert. Die Karte ist an den Knicken weich geworden. Ihr holt sie inzwischen nur noch hervor, wenn eine von euch einen neuen Laut mitbringt.',
+        'Ruths kleine Cousine möchte im nächsten Schuljahr auch an eure Schule. „Die kann besser rechnen als wir beide“, hat Ruth beim letzten Mal gesagt. Ob sie einen Platz bekommt, hängt auch davon ab, wie viele jüdische Kinder der Direktor neu aufnehmen darf. Seit dem Frühjahr 1933 begrenzt das eine Vorschrift des NS-Staats. Ruth legt für die Cousine schon einmal einen Weg auf der Karte an.',
+        'Ruth hat die Rückseite für Versuche genommen. Dort steht, mehrmals durchgestrichen, wie sie das Gluckern buchstabieren wollte. Auf der Bank vor euch dreht sich Helene um. „Darf ich mal eure Karte sehen?“ Deine Hand liegt schon auf dem Umschlag. Ruth ist noch dabei, ein abgebrochenes Stück Bleistiftmine aus der Rille auf der Bank zu angeln.'
+      ],
+      choices:[
+        {id:'wait-hand', label:'Die Hand vom Heft nehmen und Ruth fragen', to:'after-show',
+          entry:leaf(back,may,'Ruth hat Helene die Karte von vorn gezeigt. Ihre Versuche auf der Rückseite will sie selbst umblättern.')},
+        {id:'show-both', label:'Das Blatt auseinanderfalten, damit Helene die Karte sieht', to:'after-show',
+          entry:leaf(back,may,'Ich habe den ganzen Bogen aufgefaltet. Ruth hat die Rückseite abgedeckt. Sie will selbst entscheiden, wann jemand ihre Versuche liest.')}
+      ]
+    },
+    'after-show': {
+      ...middle, image:'notebook', title:'Die Rückseite',
+      paragraphs:c=>c.has('wait-hand') ? [
+        'Du schiebst das Heft ein Stück zu Ruth. „Die Karte schon“, sagt sie zu Helene. Sie legt den Daumen auf den Knick. Die Versuche bleiben darunter.',
+        'Als Helene hinausläuft, probiert Ruth ihr Gluckern an dir aus. Es klingt so überzeugend, dass draußen auf dem Gang jemand den Wasserhahn zudreht. „Für die nächste Seite“, sagt sie und faltet das Blatt selbst.'
+      ] : [
+        'Helene fährt mit dem Finger über den Knick. Ruths Hand kommt von der anderen Seite. Jetzt liegen drei Hände auf dem Papier. Helene zieht ihre zuerst zurück. „Ich wollte doch bloß gucken.“',
+        'Als ihr allein seid, streicht Ruth den Knick wieder glatt. „Ich streiche doch gerade deshalb Sachen durch, weil sie mir noch nicht gefallen. Frag mich nächstes Mal.“ Sie gibt dir das Heft zurück. Den Versuch mit dem Fallrohr nimmt sie an diesem Nachmittag auf einem eigenen Zettel mit.'
+      ],
+      choices:[{id:'carry-on',label:'Das Heft wieder einstecken',to:'empty'}]
+    },
+    empty: {
+      ...school, title:'Nur eine Tasche unter der Bank', arrivalEntry:emptySeat, source:true, journal:true,
+      paragraphs:[
+        'Wie jeden Morgen hängst du die Tasche an den linken Haken, damit Ruth an den rechten kann. Auch nach dem Klingeln hängt da nichts. Vorn sagt die Lehrerin, der Schulleiter lasse Ruth und die anderen jüdischen Schülerinnen nicht mehr zum Unterricht zu. Der Reichserziehungsminister Bernhard Rust hat am 15. November ihren Ausschluss aus den allgemeinen Schulen angeordnet.',
+        'Du bist sechzehn. Fünf Jahre lang hast du der Hand neben dir das kleine Heft hingeschoben, wenn draußen etwas zu hören war. Jetzt rollt der Bleistift aus dem Falz bis an Ruths Platz. Du musst aufstehen, um ihn zurückzuholen. Neben das Zeichen für das Schultor schreibst du, was gerade mit dem Bleistift passiert ist.',
+        'Nach dem Klingeln bleibt die Lehrerin am Pult sitzen. Du könntest warten. Zu Hause wird deine Mutter fragen, warum du so spät kommst. Und hinter der Bäckerei führt das Tor in Ruths Hof.'
+      ],
+      choices:[
+        {id:'school-route',label:'Am Pult der Lehrerin warten',to:'desk'},
+        {id:'family-route',label:'Mit dem Heft nach Hause gehen',to:'kitchen'},
+        {id:'yard-route',label:'An Ruths Hoftür klingeln',to:'yard'}
+      ]
+    },
+    desk: {
+      ...school, title:'Das Klassenbuch', source:true,
+      paragraphs:[
+        'Die Lehrerin zählt die Namen auf der Seite nach. Beim ersten Mal kommt sie auf eine andere Zahl als beim zweiten. Du legst die Hand auf die Pultkante, bevor sie das Buch schließen kann.',
+        '„Ruth hat doch gestern noch hier gesessen“, sagst du. Die Lehrerin sieht auf die offene Tür zum Gang. „Die Anweisung kommt vom Minister“, sagt sie. „Der Direktor hat mir heute früh gesagt, welche Namen ich streichen soll.“ Sie hält den Füller immer noch zwischen den Fingern.'
+      ],
+      choices:[
+        {id:'ask-list',label:'Fragen, was sie neben Ruths Namen schreibt',to:'desk-after',
+          entry:leaf(margin,nov,'Ich habe die Lehrerin gefragt. Im Klassenbuch streicht sie den Namen durch. Dass der Direktor sie dazu angewiesen hat, steht dort nicht.')},
+        {id:'copy-date',label:'Den Tag, an dem du davon erfahren hast, ins Heft schreiben',to:'desk-after',
+          entry:leaf(margin,nov,'Donnerstag, 17. November. Heute habe ich von der Lehrerin erfahren, warum Ruth nicht mehr hier sitzen darf. Die Anordnung ist vom 15. November.')}
+      ]
+    },
+    'desk-after': {
+      ...school, title:'Ein Strich mit Tinte',
+      paragraphs:c=>[
+        c.has('ask-list') ? '„Nichts daneben“, sagt die Lehrerin. Sie zieht das Lineal über die Seite und streicht Ruths Namen durch. „Wenn jemand später nur das hier liest“, sagst du, „woher weiß der dann, wer sie weggeschickt hat?“ Darauf gibt sie dir keine Antwort.' : 'Du schreibst das heutige Datum ins Heft. Die Lehrerin sieht, wie du die Ziffern unterstreichst. Sie rückt das Klassenbuch näher an sich heran und schließt es. Deine Frage, ob Ruth ihre Zeichensachen selbst holen darf, bleibt unbeantwortet.',
+        'Auf dem Heimweg kommst du an der Bäckerei vorbei. Du hörst die Glocke und siehst das Tor gleich dahinter.'
+      ],
+      choices:[
+        {id:'from-desk',label:'Bei Ruth klingeln',to:'yard'},
+        {id:'desk-home',label:'Mit deiner Notiz nach Hause gehen',to:'alone'}
+      ]
+    },
+    kitchen: {
+      ...kitchen, title:'Krümel im Falz',
+      paragraphs:[
+        'Deine Mutter legt das Messer neben den halben Brotlaib. „Und was hat die Lehrerin gemacht?“ Du sagst, dass der Direktor Ruth nicht mehr in die Schule lässt. Wenn du das so sagst, klingt die Sache schon erledigt.',
+        'Das Heft steht zwischen euch auf dem Tisch wie ein kleines Zelt. „Will ihre Mutter, dass ich mitkomme?“, fragt deine Mutter. Du hast Frau Levin gar nicht gesprochen. Ein Krümel ist in den Falz gerutscht.'
+      ],
+      choices:[
+        {id:'mother-sound',label:'Deiner Mutter zeigen, wie Ruth den Riegel hört',to:'kitchen-after',
+          entry:leaf(door,nov,'Heute habe ich Mutter das Hoftor auf der Tischkante vorgespielt. Den zweiten Schlag hat sie erst beim dritten Versuch gehört.')},
+        {id:'mother-private',label:'Das Heft schließen und mit der Mutter über die Lehrerin sprechen',to:'kitchen-after',
+          entry:leaf(margin,nov,'Mutter hat gefragt, ob die Lehrerin Ruth Lebewohl gesagt hat. Ich war nicht dabei, als Ruth von ihrem Ausschluss erfahren hat.')}
+      ]
+    },
+    'kitchen-after': {
+      ...kitchen, title:'Die Frage am Tisch',
+      paragraphs:c=>[
+        c.has('mother-sound') ? 'Tock. Tick. Deine Mutter versucht es mit dem Messergriff. Viel zu laut. Du zeigst es ihr noch einmal mit dem Fingernagel, wie Ruth es damals gemacht hat. Beim dritten Mal hört deine Mutter den Unterschied.' : '„Hat sie Ruth wenigstens Lebewohl gesagt?“, fragt deine Mutter. Du merkst, wie rasch du dir eine ganze Szene ausdenken könntest, in der Ruth vor dem Pult steht. „Ich weiß es nicht“, sagst du. Ihr sitzt einen Augenblick still, bis deine Mutter das Brot weiterschneidet.',
+        '„Soll ich mitgehen?“ Jetzt fragt sie dich. Du kannst allein bis zur Bäckerei laufen. Du kannst auch bleiben, ohne dir gleich einen guten Grund dafür zurechtzulegen.'
+      ],
+      choices:[
+        {id:'from-kitchen',label:'Allein zu Ruth hinübergehen',to:'yard'},
+        {id:'stay-kitchen',label:'Heute am Küchentisch bleiben',to:'alone'}
+      ]
+    },
+    yard: {
+      ...yard, title:'Auf der untersten Stufe',
+      paragraphs:[
+        'Frau Levin öffnet. Ruth kommt die Treppe herunter, bleibt eine Stufe über dir stehen und zupft ihren Ärmel aus der Klinke. „Hallo, {name}. Wenn du noch einen Schritt zurückgehst, kann ich die Tür zumachen, ohne dass dein Fuß drinbleibt.“ Da ist sie wieder, diese kleine Falte neben ihrem Mund.',
+        '„Wir dürfen nicht mehr zusammen zur Schule“, sagst du. Ruth nickt. „Ich weiß. Setz dich einen Moment. Oben fragt jeder, was wir jetzt machen. Kann ich hier unten einfach mal sitzen?“ Sie rückt zur Seite. Aus ihrer Strickjacke schaut ein Stück kariertes Papier.'
+      ],
+      choices:[{id:'sit',label:'Neben Ruth auf der Stufe Platz nehmen',to:'questions'}]
+    },
+    questions:{
+      ...yard, title:'Was du sie fragen kannst',
+      paragraphs:c=>[c.has('q-sound')||c.has('q-help')||c.has('q-paper')||c.has('tell-list')
+        ? 'Ihr sitzt noch einen Augenblick. Ruth zupft einen Wollfaden vom Knie. Die Haustür hinter euch bleibt geschlossen.'
+        : 'An der Wand gegenüber wandert das Licht ein Stück höher. Ruth legt beide Hände um ihre Knie. Ihr habt eine Weile für euch.'],
+      choices:questions
+    },
+    sound:{
+      ...yard, title:'Hinter dem Fenster',
+      paragraphs:[
+        'Ruth hebt den Kopf. „Hör mal ans Kellerfenster. Dieses tack – tack – tack.“ Du siehst nur den wehenden Zipfel einer Gardine. „Eine Nähmaschine?“, fragst du.',
+        '„Dachte ich auch. Bis ich die Frau unten hab Zwiebeln hacken sehen.“ Ruth legt die Stirn in Falten. „Deshalb will ich die nächste Seite so machen, dass man auch ein Fragezeichen an einen Laut hängen kann. Lass mir ein bisschen Rand dafür.“'
+      ],
+      choices:[{id:'heard-sound',label:'Das Fragezeichen neben den Entwurf setzen',to:'questions',
+        entry:leaf(back,nov,'Ruths Vorschlag für die Rückseite: ein Fragezeichen für einen Laut, dessen Ursprung wir noch nicht kennen. Am Kellerfenster hätte ich auf eine Nähmaschine getippt.')}]
+    },
+    paper:{
+      ...yard,image:'boundary',title:'Der karierte Zettel',
+      paragraphs:[
+        '„Der?“ Ruth schiebt das Papier tiefer in ihre Tasche. „Den hab ich für meine Mutter geschrieben. Sie soll ihn als Erste lesen.“',
+        'Sie fragt nicht, ob du das verstehst. Unter ihrem Absatz knirscht ein Sandkorn. Du rückst den Fuß ein Stück zur Seite, damit ihr beide Platz habt.'
+      ],
+      choices:[{id:'heard-paper',label:'Den Zettel bei Ruth lassen',to:'questions'}]
+    },
+    help:{
+      ...yard,title:'Die Rechenaufgaben',
+      paragraphs:[
+        '„Morgen? Nein, {name}. Wenn du mit dem Rechenheft hier stehst, fragt Mutter gleich, ob ich auch fleißig übe. Dabei kann ich Brüche immer noch schneller kürzen als du.“ Mit der Schuhspitze schreibt sie eine kleine Acht in den Staub.',
+        '„Mir fehlt mein Platz da drin. Auch wenn ich eure Aufgaben nicht haben will.“ Ruth wischt die Acht mit dem Absatz fort. Du steckst die Hand, mit der du schon nach deiner Schultasche gefasst hast, in die Manteltasche.'
+      ],
+      choices:[{id:'heard-help',label:'Die Schultasche geschlossen lassen',to:'questions'}]
+    },
+    told:{
+      ...yard,title:'Was du vom Pult mitbringst',
+      paragraphs:[
+        'Du erzählst Ruth, dass du nachgefragt hast und wie die Lehrerin den Namen durchgestrichen hat. „Mit einem Lineal?“, fragt sie. Du nickst.',
+        'Ruth knickt den Saum ihrer Jacke zwischen Daumen und Finger. „Als hätte ich mich verrechnet und sie müsste den Fehler anstreichen.“ Sie schaut dich an. „Gut, dass du mir das selber sagst.“'
+      ],
+      choices:[{id:'heard-list',label:'Noch einen Augenblick sitzen bleiben',to:'questions'}]
+    },
+    arrange:{
+      ...yard,title:'Bevor ihr aufsteht',
+      paragraphs:c=>[
+        c.has('wait-hand') ? 'Ruth tippt mit dem Finger auf deine Manteltasche. „Weißt du noch, wie Helene ans Heft wollte und du mich erst gefragt hast? Ich hätt dir damals schon sagen können, dass du meine krummen Sachen ruhig lesen darfst.“' : 'Ruth tippt auf deine Manteltasche. „Bei Helene damals wäre ich am liebsten mit dem ganzen Blatt abgehauen. Manches will ich dir zeigen, ohne dass nachher die ganze Klasse meinen Entwurf kennt.“',
+        c.has('q-sound') ? '„Für den Rand haben wir ja schon eine Idee“, sagt sie. „Wenn du magst, zeichne ich dir eine kleine Erklärung dafür. Die kann ich im Januar selbst bei dir einwerfen.“' :
+          c.has('wait-hand') ? '„Ich würde dir gern eine Zeichenerklärung machen. Für unser Tor. Bei dir reicht der Briefkastenschlitz bis zur Straße, da kann ich sie dir im Januar selbst einwerfen.“' : '„Ein loses Blatt für deine Tasche möchte ich im Moment lieber nicht machen. Wenn dir was an der Karte liegt, können wir uns im Januar hier treffen und zusammen dran schreiben.“',
+        'Oben ruft Frau Levin. Ruth steht auf. „Im Januar am ersten Sonntag, wenn du herkommst. Sonst behalt das Heft erst mal.“'
+      ],
+      choices:c=>[
+        {id:'promise-meet',label:'Mit Ruth den ersten Sonntag am Hoftor verabreden',to:'together',
+          entry:leaf(door,jan,'Heute haben Ruth und ich das Tor hinter der Bäckerei ergänzt. Der Strich muss viel feiner sein als beim Schultor. Wir haben beide unterschrieben.')},
+        ...(c.has('q-sound')||c.has('wait-hand') ? [{id:'request-key',label:'Ruth um die angebotene Zeichenerklärung für dich bitten',to:'message',
+          entry:leaf(c.has('q-sound') ? back : door,jan,c.has('q-sound') ? 'Im Falz liegt Ruths Zeichenerklärung mit dem Fragezeichen für das Geräusch am Kellerfenster.' : 'Im Falz liegt Ruths Streifen mit zwei Erhebungen für die beiden Schläge des Schultors.')}] : []),
+        {id:'keep-fold',label:'Das Heft erst einmal zu Hause behalten',to:'alone'}
+      ]
+    },
+    together:{
+      ...last, place:'Am verabredeten Hoftor', title:'Ein Laut für zwei',
+      paragraphs:c=>[
+        'Am ersten Sonntag im Januar hast du das Heft unter dem Mantel, weil es nieselt. Ruth steht schon hinter der Bäckerei im Torweg. „Unser Hoftor fehlt noch auf der Karte“, sagt sie. Ihr müsst es viermal auf- und zumachen, bis überhaupt etwas zu hören ist. So anders als die zwei Schläge am Schultor.',
+        c.has('q-sound') ? '„Das ist einer für unser Fragezeichen“, sagst du. Ruth schüttelt den Kopf. „Wir wissen doch genau, was das ist. Es ist bloß verflucht leise.“ Sie nimmt deinen Stift.' : '„Ein Punkt reicht da wohl“, sagst du. Ruth zieht die Brauen zusammen. „Rund und dick. Für so ein dünnes Quietschen. Gib her.“',
+        'Hinter der Bäckerglocke zeichnet sie den Hof ein. Das Zeichen fürs Tor lässt sie dich setzen. Es wird ein Strich, so fein, dass man mit dem Gesicht ganz nah ans Blatt muss. Ruth schaut ihn an. „Genau so leise, {name}. Jetzt stimmt’s.“',
+        'Sie muss hinauf. Du legst den Stift in den Falz. Unten stehen eure Namen und der Tag, an dem ihr zu zweit im Regen am Riegel gerüttelt habt.'
+      ]
+    },
+    message:{
+      ...last, image:c=>c.has('q-sound')?'notebook':'letter', place:'Am Briefkasten', title:'Mit Ruths Hand geschrieben',
+      paragraphs:c=>[
+        'An einem Morgen im Januar findest du einen gefalteten Streifen im Briefkasten. Er ist so schmal, dass er zwischen die beiden Hälften eurer Karte passt. Auf der Außenseite steht dein Name in Ruths Schrift.',
+        c.has('q-sound') ? '„{name}, hier ist mein Zeichen für den Keller. Ein kleines ? mit einem Strich als Fuß, sonst sieht es aus wie ein krummer Nagel. Wenn du selbst nicht weißt, was du hörst, kannst du es daneben malen. Wenn du bloß nicht weißt, was ICH gehört habe, frag mich. Ruth“' :
+          '„{name}, dreh den Streifen um und fahr mit dem Finger drüber. Fühlst du die zwei Buckel? Hab sie mit der Stricknadel ins Papier gedrückt. Der dicke ist fürs Tock am Schultor und der kleine fürs Tick. Jetzt kannst du meine Karte wirklich mit den Augen zu lesen. Für die Bäckerglocke muss mir noch was einfallen. Ruth“',
+        'Du probierst es am Küchentisch aus. Dann legst du den Streifen wieder lose in den Falz. Auf der Rückseite hat Ruth mit einem stumpfen Bleistift noch etwas dazugeschrieben. „Diesmal nicht mitten in den Rinnstein, bitte.“'
+      ]
+    },
+    alone:{
+      ...last, place:'Am Küchentisch', image:'notebook',title:'Die Stelle im Falz',
+      paragraphs:c=>[
+        c.has('keep-fold') ? 'An einem Nachmittag im Januar nimmst du das Heft wieder aus der Schublade. Seit eurem Gespräch auf der Treppe liegt es bei dir. Ihr habt nichts weiter verabredet.' : 'An einem Nachmittag im Januar suchst du ein sauberes Blatt. Unter den Schulheften liegt der kleine Bogen. Seit jenem Novembertag ist zwischen dir und Ruth keine Nachricht hin und her gegangen.',
+        c.has('mother-sound') ? 'Deine Mutter hört den Bleistift auf den Tisch fallen. Vom Herd aus macht sie dir den zweiten Schlag nach. Diesmal trifft sie ihn genau. Was ihr damals am Küchentisch ausprobiert habt, ist eure Erinnerung. Ruth war nicht dabei.' :
+          c.has('ask-list')||c.has('copy-date') ? 'Die Zeilen vom November sind mit der Feder geschrieben. Du erkennst noch den kleinen dunklen Klecks von der Pultkante. Das sind deine Sätze über die Schule. Daneben stehen Ruths alte Bleistiftzeichen.' : 'Du klappst die erste Seite auf. Der Falz ist an der Stelle dunkel geworden, an der der Bleistift sitzt. Auf der einen Seite deine Schrift, auf der anderen Ruths Hand, die beim Schreiben immer ein bisschen aufwärts lief.',
+        'Du fährst über die Stelle, an der du das Tor gezeichnet hast, und hörst Ruth noch einmal über deine Kartoffel lachen. Was sie heute auf die Karte setzen würde, weißt du nicht. Du faltest das Blatt auf den alten Kanten zusammen.'
+      ]
+    }
+  }};
+})();
