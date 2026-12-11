@@ -692,7 +692,7 @@ const story = {
       "chapter": 15,
       "place": "Berlin",
       "title": "Nach dem 9. November",
-      "art": 2,
+      "art": 12,
       "text": "Die Gewalt im November 1938 erreicht die Straße, in der du Ruths Schulheft abgegeben hast. Jetzt bittet sie dich um Dinge, die zu ihrem eigenen Leben gehören. Die Tante lebt in der Nähe. Bei ihr ist Ruth erreichbar und kann dir selbst sagen, was im beschädigten Laden liegt.",
       "note": "Beim Novemberpogrom wurden Synagogen, Geschäfte und Wohnungen angegriffen. Jüdische Menschen wurden misshandelt, ermordet und massenhaft verschleppt. Die Gewalt war organisiert.",
       "choices": [
