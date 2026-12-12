@@ -12,9 +12,10 @@ const value = (field, context) => typeof field === 'function' ? field(context) :
 function read(scene, history) {
   const page = scenes[scene];
   assert.ok(page, `Unbekannte Szene: ${scene}`);
-  const context = {name: 'Mia', has: id => history.includes(id)};
+  const context = {name: 'Mia', last: history.at(-1), has: id => history.includes(id)};
   return {
     paragraphs: value(page.paragraphs, context),
+    image: value(page.image, context),
     choices: value(page.choices, context) || [],
     ending: !!page.ending,
   };
@@ -36,7 +37,8 @@ test('Jede angebotene Entscheidung führt weiter, alle Szenen und Schlüsse sind
   const visited = new Set();
   const endings = new Set();
   function visit(scene, history) {
-    const {paragraphs, choices, ending} = read(scene, history);
+    const {paragraphs, choices, ending, image} = read(scene, history);
+    assert.ok(fs.existsSync(path.join(__dirname, '../bilder', image + '.webp')), image);
     visited.add(scene);
     assert.ok(paragraphs?.length && paragraphs.every(p => typeof p === 'string' && p.trim()));
     if (ending) {
@@ -110,4 +112,26 @@ test('Ruth entscheidet aufgrund gemeinsamer Erlebnisse über den Zettel und sein
   const note = ids => play([...ids, 'leave-talk', 'request-key']).paragraphs;
   assert.notDeepEqual(note(shared), note(withSound));
   assert.match(note(withSound).join(' '), /mein Zeichen für den Keller/);
+});
+
+test('Jeder Schluss erinnert an die gewählte Zeichnung am Schultor', () => {
+  const [, ...shared] = fromBeginning('wait-hand', ['yard-route']);
+  for (const ending of ['promise-meet', 'request-key', 'keep-fold']) {
+    const continuation = [...shared, 'leave-talk', ending];
+    const strokes = play(['two-strokes', ...continuation]);
+    const point = play(['word-gate', ...continuation]);
+    assert.ok(strokes.ending && point.ending);
+    assert.match(strokes.paragraphs.join(' '), /Strich/);
+    assert.match(point.paragraphs.join(' '), /Kartoffel/);
+  }
+});
+
+test('Auf der Treppe zählt die zuletzt besprochene Frage unabhängig von der Reihenfolge', () => {
+  const start = fromBeginning('show-both', ['yard-route']);
+  const help = ['q-help', 'heard-help'];
+  const paper = ['q-paper', 'heard-paper'];
+  const after = (...steps) => play([...start, ...steps]).paragraphs;
+  assert.deepEqual(after(...help, ...paper), after(...paper));
+  assert.deepEqual(after(...paper, ...help), after(...help));
+  assert.notDeepEqual(after(...help), after(...paper));
 });

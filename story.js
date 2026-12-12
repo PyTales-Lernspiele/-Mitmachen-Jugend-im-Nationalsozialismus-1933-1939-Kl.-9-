@@ -1,7 +1,7 @@
 'use strict';
 
 (() => {
-  const door = 'Das Hoftor';
+  const door = 'Die Tore';
   const back = 'Die Rückseite';
   const margin = 'Neben der Karte';
   const leaf = (leaf, date, text) => ({leaf, date, text});
@@ -31,13 +31,21 @@
     return options;
   }
 
-  window.book = {start:'start', scenes:{
+  function letter(c) {
+    return [
+      c.has('q-sound') ? '„{name}, hier ist mein Zeichen für den Keller. Ein kleines ? mit einem Strich als Fuß, sonst sieht es aus wie ein krummer Nagel. Wenn du selbst nicht weißt, was du hörst, kannst du es daneben malen. Wenn du bloß nicht weißt, was ICH gehört habe, frag mich. Ruth“' :
+        '„{name}, dreh den Streifen um und fahr mit dem Finger drüber. Fühlst du die zwei Buckel? Hab sie mit der Stricknadel ins Papier gedrückt. Der dicke ist fürs Tock am Schultor und der kleine fürs Tick. Jetzt kannst du unsere Karte mit geschlossenen Augen lesen. Für die Bäckerglocke muss mir noch was einfallen. Ruth“',
+      c.has('two-strokes') ? '„Grete hat uns die beiden Striche geklaut. Sie klopft jetzt immer so bei mir an. Einmal fest, einmal ganz sacht.“' : '„Grete will wissen, wer von uns die Kartoffel ans Schultor gemalt hat. Ich hab gesagt, du zeichnest sonst sehr gut.“'
+    ];
+  }
+
+  window.book = {start:'start', back, scenes:{
     start: {
       ...first, title:'Das Tor hat zwei Stimmen',
       paragraphs:[
         'Ruth hat die Nase fast auf der Bank. Unter ihrem Ärmel knistert das Blatt, das ihr eben zu einem Heft gefaltet habt. Vom Hof her schlägt das Tor. Du malst einen dicken Punkt.',
         '„Ein Punkt, {name}? Dann könnte es genauso gut eine Kartoffel sein.“ Ruth nimmt deinen Bleistift und schlägt mit dem Holz gegen die Bank. Tock. Mit dem Fingernagel setzt sie ein leises Tick dahinter. Draußen geht das Tor noch einmal. Genau so klingt es.',
-        'Ihr seid elf. Bis zum Sommer wollt ihr eine Karte zeichnen, mit der man sich im Viertel bei geschlossenen Augen auskennt. Ruth hört sogar, ob jemand beim Bäcker den Laden betritt oder verlässt. Aber eine lesbare Karte kriegt sie allein kaum hin. „Das Tor liegt bei dir mitten im Rinnstein“, sagst du. Jetzt will keine von euch den Bleistift loslassen.'
+        'Ihr seid elf. Bis zum Sommer wollt ihr eine Karte zeichnen, mit der man sich im Viertel sogar mit geschlossenen Augen zurechtfindet. Ruth hört an der Bäckerglocke, ob jemand kommt oder geht. Aber zeichnen kannst du besser. „Bei dir liegt das Tor mitten im Rinnstein“, sagst du und greifst nach dem Bleistift. Keine von euch lässt los.'
       ],
       prompt:'Wie soll das Tor ins Heft?',
       choices:[
@@ -58,13 +66,13 @@
     unfold: {
       ...middle, title:'„Darf ich mal?“',
       paragraphs:[
-        'Die Bäckerglocke ist längst eingetragen. Auch der Milchwagen und das Fallrohr, in dem es nach einem Schauer noch minutenlang gluckert. Die Karte ist an den Knicken weich geworden. Ihr holt sie inzwischen nur noch hervor, wenn eine von euch einen neuen Laut mitbringt.',
-        'Ruths kleine Cousine möchte im nächsten Schuljahr auch an eure Schule. „Die kann besser rechnen als wir beide“, hat Ruth beim letzten Mal gesagt. Ob sie einen Platz bekommt, hängt auch davon ab, wie viele jüdische Kinder der Direktor neu aufnehmen darf. Seit dem Frühjahr 1933 begrenzt das eine Vorschrift des NS-Staats. Ruth legt für die Cousine schon einmal einen Weg auf der Karte an.',
-        'Ruth hat die Rückseite für Versuche genommen. Dort steht, mehrmals durchgestrichen, wie sie das Gluckern buchstabieren wollte. Auf der Bank vor euch dreht sich Helene um. „Darf ich mal eure Karte sehen?“ Deine Hand liegt schon auf dem Umschlag. Ruth ist noch dabei, ein abgebrochenes Stück Bleistiftmine aus der Rille auf der Bank zu angeln.'
+        'Die Bäckerglocke, der Milchwagen, das Gluckern im Fallrohr nach einem Schauer. Eure Karte ist voll. Nur am Rand hat Ruth noch Platz für eine gepunktete Linie gefunden. „Das ist Gretes Schulweg. Ab hier muss sie immer der Nase nach. Frische Schrippen.“',
+        'Grete ist Ruths kleine Cousine. Sie möchte nächstes Jahr an eure Schule. „Sie rechnet uns beide unter den Tisch“, sagt Ruth. Ob Grete einen Platz bekommt, ist trotzdem ungewiss. Seit dem Frühjahr 1933 begrenzt der NS-Staat, wie viele jüdische Kinder höhere Schulen neu aufnehmen dürfen.',
+        'Auf der Rückseite hat Ruth sechsmal versucht, das Gluckern im Fallrohr aufzuschreiben. Fünf Versuche sind durchgestrichen. Da dreht sich Helene von der Bank vor euch um. „Darf ich mal eure Karte sehen?“ Deine Hand liegt schon auf dem Umschlag.'
       ],
       choices:[
         {id:'wait-hand', label:'Die Hand vom Heft nehmen und Ruth fragen', to:'after-show',
-          entry:leaf(back,may,'Ruth hat Helene die Karte von vorn gezeigt. Ihre Versuche auf der Rückseite will sie selbst umblättern.')},
+          entry:leaf(back,may,'Ruth hat Helene vorn Gretes Schulweg gezeigt. Die Versuche auf der Rückseite hat sie für sich behalten.')},
         {id:'show-both', label:'Das Blatt auseinanderfalten, damit Helene die Karte sieht', to:'after-show',
           entry:leaf(back,may,'Ich habe den ganzen Bogen aufgefaltet. Ruth hat die Rückseite abgedeckt. Sie will selbst entscheiden, wann jemand ihre Versuche liest.')}
       ]
@@ -72,8 +80,8 @@
     'after-show': {
       ...middle, image:'notebook', title:'Die Rückseite',
       paragraphs:c=>c.has('wait-hand') ? [
-        'Du schiebst das Heft ein Stück zu Ruth. „Die Karte schon“, sagt sie zu Helene. Sie legt den Daumen auf den Knick. Die Versuche bleiben darunter.',
-        'Als Helene hinausläuft, probiert Ruth ihr Gluckern an dir aus. Es klingt so überzeugend, dass draußen auf dem Gang jemand den Wasserhahn zudreht. „Für die nächste Seite“, sagt sie und faltet das Blatt selbst.'
+        '„Ruth?“ Du schiebst ihr das Heft hin. „Die Karte schon“, sagt sie zu Helene und zeigt ihr die gepunktete Linie. Ihr Daumen hält den Knick fest. Die Versuche bleiben darunter.',
+        'Als Helene hinausläuft, macht Ruth dir das Fallrohr vor. Es klingt so echt, dass du zum Fenster schaust. Ruth grinst. „Später mach ich mal ein Hörspiel. Mit einem Wolkenbruch, der ganz Berlin unter Wasser setzt.“'
       ] : [
         'Helene fährt mit dem Finger über den Knick. Ruths Hand kommt von der anderen Seite. Jetzt liegen drei Hände auf dem Papier. Helene zieht ihre zuerst zurück. „Ich wollte doch bloß gucken.“',
         'Als ihr allein seid, streicht Ruth den Knick wieder glatt. „Ich streiche doch gerade deshalb Sachen durch, weil sie mir noch nicht gefallen. Frag mich nächstes Mal.“ Sie gibt dir das Heft zurück. Den Versuch mit dem Fallrohr nimmt sie an diesem Nachmittag auf einem eigenen Zettel mit.'
@@ -82,9 +90,10 @@
     },
     empty: {
       ...school, title:'Nur eine Tasche unter der Bank', arrivalEntry:emptySeat, source:true, journal:true,
-      paragraphs:[
+      paragraphs:c=>[
         'Wie jeden Morgen hängst du die Tasche an den linken Haken, damit Ruth an den rechten kann. Auch nach dem Klingeln hängt da nichts. Vorn sagt die Lehrerin, der Schulleiter lasse Ruth und die anderen jüdischen Schülerinnen nicht mehr zum Unterricht zu. Der Reichserziehungsminister Bernhard Rust hat am 15. November ihren Ausschluss aus den allgemeinen Schulen angeordnet.',
-        'Du bist sechzehn. Fünf Jahre lang hast du der Hand neben dir das kleine Heft hingeschoben, wenn draußen etwas zu hören war. Jetzt rollt der Bleistift aus dem Falz bis an Ruths Platz. Du musst aufstehen, um ihn zurückzuholen. Neben das Zeichen für das Schultor schreibst du, was gerade mit dem Bleistift passiert ist.',
+        'Du bist sechzehn. Seit fünf Jahren schiebst du Ruth das Heft hin, wenn draußen etwas zu hören ist. Heute rollt der Bleistift aus dem Falz bis an die Tischkante. Du wartest darauf, dass Ruth ihn aufhält. Er fällt.',
+        c.has('two-strokes') ? 'Du hebst ihn auf. Von den beiden Strichen am Schultor ist der feine fast weg. Du ziehst ihn nach und schreibst daneben, was gerade passiert ist.' : 'Du hebst ihn auf. Neben deinem dicken Punkt steht noch immer „Tor“. Ruths kleines „tock tick“ passt gerade darunter. Du schreibst in die nächste Zeile, was gerade passiert ist.',
         'Nach dem Klingeln bleibt die Lehrerin am Pult sitzen. Du könntest warten. Zu Hause wird deine Mutter fragen, warum du so spät kommst. Und hinter der Bäckerei führt das Tor in Ruths Hof.'
       ],
       choices:[
@@ -94,7 +103,7 @@
       ]
     },
     desk: {
-      ...school, title:'Das Klassenbuch', source:true,
+      ...school, image:'klassenbuch', title:'Das Klassenbuch', source:true,
       paragraphs:[
         'Die Lehrerin zählt die Namen auf der Seite nach. Beim ersten Mal kommt sie auf eine andere Zahl als beim zweiten. Du legst die Hand auf die Pultkante, bevor sie das Buch schließen kann.',
         '„Ruth hat doch gestern noch hier gesessen“, sagst du. Die Lehrerin sieht auf die offene Tür zum Gang. „Die Anweisung kommt vom Minister“, sagt sie. „Der Direktor hat mir heute früh gesagt, welche Namen ich streichen soll.“ Sie hält den Füller immer noch zwischen den Fingern.'
@@ -107,9 +116,9 @@
       ]
     },
     'desk-after': {
-      ...school, title:'Ein Strich mit Tinte',
+      ...school, image:c=>c.has('ask-list')?'klassenbuch':'empty', title:'Ein Strich mit Tinte',
       paragraphs:c=>[
-        c.has('ask-list') ? '„Nichts daneben“, sagt die Lehrerin. Sie zieht das Lineal über die Seite und streicht Ruths Namen durch. „Wenn jemand später nur das hier liest“, sagst du, „woher weiß der dann, wer sie weggeschickt hat?“ Darauf gibt sie dir keine Antwort.' : 'Du schreibst das heutige Datum ins Heft. Die Lehrerin sieht, wie du die Ziffern unterstreichst. Sie rückt das Klassenbuch näher an sich heran und schließt es. Deine Frage, ob Ruth ihre Zeichensachen selbst holen darf, bleibt unbeantwortet.',
+        c.has('ask-list') ? '„Nichts daneben.“ Die Lehrerin legt das Lineal an und streicht Ruths Namen durch. „Dann sieht das ja aus, als wäre sie von selber gegangen.“ Du wartest. Die Lehrerin wischt die Tinte vom Lineal.' : 'Du schreibst das heutige Datum ins Heft. Die Lehrerin sieht, wie du die Ziffern unterstreichst. Sie rückt das Klassenbuch näher an sich heran und schließt es. Deine Frage, ob Ruth ihre Zeichensachen selbst holen darf, bleibt unbeantwortet.',
         'Auf dem Heimweg kommst du an der Bäckerei vorbei. Du hörst die Glocke und siehst das Tor gleich dahinter.'
       ],
       choices:[
@@ -121,11 +130,11 @@
       ...kitchen, title:'Krümel im Falz',
       paragraphs:[
         'Deine Mutter legt das Messer neben den halben Brotlaib. „Und was hat die Lehrerin gemacht?“ Du sagst, dass der Direktor Ruth nicht mehr in die Schule lässt. Wenn du das so sagst, klingt die Sache schon erledigt.',
-        'Das Heft steht zwischen euch auf dem Tisch wie ein kleines Zelt. „Will ihre Mutter, dass ich mitkomme?“, fragt deine Mutter. Du hast Frau Levin gar nicht gesprochen. Ein Krümel ist in den Falz gerutscht.'
+        'Das Heft steht zwischen euch auf dem Tisch wie ein kleines Zelt. „Wie hat Ruth das denn erfahren?“, fragt deine Mutter. Du streichst einen Krümel aus dem Falz. „Ich hab sie heute gar nicht gesehen.“'
       ],
       choices:[
         {id:'mother-sound',label:'Deiner Mutter zeigen, wie Ruth den Riegel hört',to:'kitchen-after',
-          entry:leaf(door,nov,'Heute habe ich Mutter das Hoftor auf der Tischkante vorgespielt. Den zweiten Schlag hat sie erst beim dritten Versuch gehört.')},
+          entry:leaf(door,nov,'Heute habe ich Mutter das Schultor auf der Tischkante vorgespielt. Den zweiten Schlag hat sie erst beim dritten Versuch gehört.')},
         {id:'mother-private',label:'Das Heft schließen und mit der Mutter über die Lehrerin sprechen',to:'kitchen-after',
           entry:leaf(margin,nov,'Mutter hat gefragt, ob die Lehrerin Ruth Lebewohl gesagt hat. Ich war nicht dabei, als Ruth von ihrem Ausschluss erfahren hat.')}
       ]
@@ -134,33 +143,38 @@
       ...kitchen, title:'Die Frage am Tisch',
       paragraphs:c=>[
         c.has('mother-sound') ? 'Tock. Tick. Deine Mutter versucht es mit dem Messergriff. Viel zu laut. Du zeigst es ihr noch einmal mit dem Fingernagel, wie Ruth es damals gemacht hat. Beim dritten Mal hört deine Mutter den Unterschied.' : '„Hat sie Ruth wenigstens Lebewohl gesagt?“, fragt deine Mutter. Du merkst, wie rasch du dir eine ganze Szene ausdenken könntest, in der Ruth vor dem Pult steht. „Ich weiß es nicht“, sagst du. Ihr sitzt einen Augenblick still, bis deine Mutter das Brot weiterschneidet.',
-        '„Soll ich mitgehen?“ Jetzt fragt sie dich. Du kannst allein bis zur Bäckerei laufen. Du kannst auch bleiben, ohne dir gleich einen guten Grund dafür zurechtzulegen.'
+        '„Wenn du zu Ruth willst, komm ich mit.“ Mutter greift schon nach der Schürzenschleife. „Warte“, sagst du. „Ich weiß noch gar nicht, was ich ihr sagen soll.“'
       ],
-      choices:[
-        {id:'from-kitchen',label:'Allein zu Ruth hinübergehen',to:'yard'},
+      choices:c=>[
+        {id:'from-kitchen', label:c.has('mother-sound') ? 'Allein zu Ruth gehen und unterwegs auf die Tore hören' : 'Allein zu Ruth gehen und ihr die erste Frage überlassen', to:'yard',
+          entry:leaf(margin,nov,c.has('mother-sound') ? 'Von uns bis zur Bäckerei drei Tore. Ich habe auf den zweiten Schlag gewartet wie Mutter vorhin. Keins klang wie unseres.' : 'Bis zur Bäckerei hatte ich Mutters Frage im Kopf. Vor der Haustür habe ich mir vorgenommen, Ruth erst mal reden zu lassen.')},
         {id:'stay-kitchen',label:'Heute am Küchentisch bleiben',to:'alone'}
       ]
     },
     yard: {
       ...yard, title:'Auf der untersten Stufe',
       paragraphs:[
-        'Frau Levin öffnet. Ruth kommt die Treppe herunter, bleibt eine Stufe über dir stehen und zupft ihren Ärmel aus der Klinke. „Hallo, {name}. Wenn du noch einen Schritt zurückgehst, kann ich die Tür zumachen, ohne dass dein Fuß drinbleibt.“ Da ist sie wieder, diese kleine Falte neben ihrem Mund.',
+        'Frau Levin öffnet. Ruth kommt die Treppe herunter und bleibt eine Stufe über dir stehen. „Sag mal, {name}, soll dein Fuß draußen bleiben oder kommt der mit rein?“ Du ziehst ihn von der Schwelle. Da ist sie wieder, diese kleine Falte neben ihrem Mund.',
         '„Wir dürfen nicht mehr zusammen zur Schule“, sagst du. Ruth nickt. „Ich weiß. Setz dich einen Moment. Oben fragt jeder, was wir jetzt machen. Kann ich hier unten einfach mal sitzen?“ Sie rückt zur Seite. Aus ihrer Strickjacke schaut ein Stück kariertes Papier.'
       ],
       choices:[{id:'sit',label:'Neben Ruth auf der Stufe Platz nehmen',to:'questions'}]
     },
     questions:{
       ...yard, title:'Was du sie fragen kannst',
-      paragraphs:c=>[c.has('q-sound')||c.has('q-help')||c.has('q-paper')||c.has('tell-list')
-        ? 'Ihr sitzt noch einen Augenblick. Ruth zupft einen Wollfaden vom Knie. Die Haustür hinter euch bleibt geschlossen.'
-        : 'An der Wand gegenüber wandert das Licht ein Stück höher. Ruth legt beide Hände um ihre Knie. Ihr habt eine Weile für euch.'],
+      paragraphs:c=>[{
+        'heard-list':'Ruth streicht mit dem Daumen über die Kante der Stufe, einmal hin, einmal zurück. Du lässt ihr Zeit.',
+        'heard-help':'Von der Acht im Staub ist noch ein halber Kreis übrig. Ihr sitzt beide da und schaut ihn an.',
+        'heard-paper':'Ruth lässt den Zettel in der Tasche. Nach einer Weile rückt sie ein Stück näher zu dir.',
+        'heard-sound':'Das Klopfen setzt aus. Ruth spitzt die Ohren. Ihr wartet, bis es wieder anfängt.'
+      }[c.last] || 'An der Wand gegenüber wandert das Licht ein Stück höher. Ruth legt beide Hände um ihre Knie. Ihr habt eine Weile für euch.'],
       choices:questions
     },
     sound:{
-      ...yard, title:'Hinter dem Fenster',
+      ...yard, image:'fenster', title:'Hinter dem Fenster',
       paragraphs:[
         'Ruth hebt den Kopf. „Hör mal ans Kellerfenster. Dieses tack – tack – tack.“ Du siehst nur den wehenden Zipfel einer Gardine. „Eine Nähmaschine?“, fragst du.',
-        '„Dachte ich auch. Bis ich die Frau unten hab Zwiebeln hacken sehen.“ Ruth legt die Stirn in Falten. „Deshalb will ich die nächste Seite so machen, dass man auch ein Fragezeichen an einen Laut hängen kann. Lass mir ein bisschen Rand dafür.“'
+        '„Dachte ich auch. Bis ich die Frau unten hab Zwiebeln hacken sehen.“ Ruth lacht leise. „Stell dir das mal im Hörspiel vor. Ich könnte eine ganze Schneiderei spielen, mit einer einzigen Zwiebel.“',
+        'Sie beugt sich über die Karte. „Lass mir ein bisschen Rand. Da kommt ein Fragezeichen hin, wenn wir bloß raten, was wir hören.“'
       ],
       choices:[{id:'heard-sound',label:'Das Fragezeichen neben den Entwurf setzen',to:'questions',
         entry:leaf(back,nov,'Ruths Vorschlag für die Rückseite: ein Fragezeichen für einen Laut, dessen Ursprung wir noch nicht kennen. Am Kellerfenster hätte ich auf eine Nähmaschine getippt.')}]
@@ -192,10 +206,10 @@
     arrange:{
       ...yard,title:'Bevor ihr aufsteht',
       paragraphs:c=>[
-        c.has('wait-hand') ? 'Ruth tippt mit dem Finger auf deine Manteltasche. „Weißt du noch, wie Helene ans Heft wollte und du mich erst gefragt hast? Ich hätt dir damals schon sagen können, dass du meine krummen Sachen ruhig lesen darfst.“' : 'Ruth tippt auf deine Manteltasche. „Bei Helene damals wäre ich am liebsten mit dem ganzen Blatt abgehauen. Manches will ich dir zeigen, ohne dass nachher die ganze Klasse meinen Entwurf kennt.“',
-        c.has('q-sound') ? '„Für den Rand haben wir ja schon eine Idee“, sagt sie. „Wenn du magst, zeichne ich dir eine kleine Erklärung dafür. Die kann ich im Januar selbst bei dir einwerfen.“' :
-          c.has('wait-hand') ? '„Ich würde dir gern eine Zeichenerklärung machen. Für unser Tor. Bei dir reicht der Briefkastenschlitz bis zur Straße, da kann ich sie dir im Januar selbst einwerfen.“' : '„Ein loses Blatt für deine Tasche möchte ich im Moment lieber nicht machen. Wenn dir was an der Karte liegt, können wir uns im Januar hier treffen und zusammen dran schreiben.“',
-        'Oben ruft Frau Levin. Ruth steht auf. „Im Januar am ersten Sonntag, wenn du herkommst. Sonst behalt das Heft erst mal.“'
+        c.has('wait-hand') ? '„Weißt du noch, wie du mich vor Helene gefragt hast, ob sie das Heft sehen darf?“ Ruth tippt auf deine Manteltasche. „Du darfst übrigens auch die Rückseite lesen. Sogar den durchgestrichenen Quatsch.“' : 'Ruth tippt auf deine Manteltasche. „Bei Helene damals wär ich am liebsten mit dem ganzen Blatt abgehauen. Ich hab den Zettel mit dem Fallrohr noch. Den behalt ich für mich. Aber die Karte ist immer noch unsere, oder?“ Du nickst.',
+        c.has('q-sound') ? '„Das mit dem Fragezeichen zeichne ich dir auf, wenn du magst. Nur für dich. Ich werfe es dir im Januar ein.“' :
+          c.has('wait-hand') ? '„Für unser Schultor ist mir was eingefallen. Eine Zeichenerklärung, die du sogar im Dunkeln lesen kannst. Soll ich sie dir im Januar in den Briefkasten werfen?“' : '„Einen losen Zettel für deine Tasche mach ich diesmal lieber nicht. Ich würd gern selber in die Karte zeichnen.“',
+        'Oben ruft Frau Levin. Ruth steht auf. „Wir könnten uns auch hier am Tor treffen. Am ersten Sonntag im Januar. Was meinst du?“'
       ],
       choices:c=>[
         {id:'promise-meet',label:'Mit Ruth den ersten Sonntag am Hoftor verabreden',to:'together',
@@ -208,28 +222,34 @@
     together:{
       ...last, place:'Am verabredeten Hoftor', title:'Ein Laut für zwei',
       paragraphs:c=>[
-        'Am ersten Sonntag im Januar hast du das Heft unter dem Mantel, weil es nieselt. Ruth steht schon hinter der Bäckerei im Torweg. „Unser Hoftor fehlt noch auf der Karte“, sagt sie. Ihr müsst es viermal auf- und zumachen, bis überhaupt etwas zu hören ist. So anders als die zwei Schläge am Schultor.',
-        c.has('q-sound') ? '„Das ist einer für unser Fragezeichen“, sagst du. Ruth schüttelt den Kopf. „Wir wissen doch genau, was das ist. Es ist bloß verflucht leise.“ Sie nimmt deinen Stift.' : '„Ein Punkt reicht da wohl“, sagst du. Ruth zieht die Brauen zusammen. „Rund und dick. Für so ein dünnes Quietschen. Gib her.“',
-        'Hinter der Bäckerglocke zeichnet sie den Hof ein. Das Zeichen fürs Tor lässt sie dich setzen. Es wird ein Strich, so fein, dass man mit dem Gesicht ganz nah ans Blatt muss. Ruth schaut ihn an. „Genau so leise, {name}. Jetzt stimmt’s.“',
-        'Sie muss hinauf. Du legst den Stift in den Falz. Unten stehen eure Namen und der Tag, an dem ihr zu zweit im Regen am Riegel gerüttelt habt.'
+        'Der erste Sonntag im Januar ist gleich der Neujahrstag. Weil es nieselt, hast du das Heft unter dem Mantel. Ruth wartet hinter der Bäckerei. Sie fährt Gretes gepunkteten Schulweg zurück bis zur Glocke. „Hier biegen wir jetzt ab. Bis zu mir. Unser Hoftor fehlt noch.“ Ihr müsst es viermal auf- und zumachen, bis überhaupt etwas zu hören ist.',
+        c.has('q-sound') ? '„Das ist einer für unser Fragezeichen“, sagst du. Ruth schüttelt den Kopf. „Wir wissen doch genau, was das ist. Es ist bloß verflucht leise.“ Sie hält dir das Heft hin.' : '„Ein Punkt reicht da wohl“, sagst du. Ruth zieht die Brauen zusammen. „Rund und dick. Für so ein dünnes Quietschen.“ Sie hält dir das Heft hin. „Du kannst doch so fein zeichnen.“',
+        c.has('two-strokes') ? 'Du schaust nach, wie dünn ihr damals den zweiten Schlag am Schultor gezeichnet habt. Für Ruths Hoftor muss dein Strich noch feiner sein. Du setzt die Spitze so leicht auf, dass du sie kaum spürst.' : 'Du schreibst „Tor“ neben die Bäckerei. „Diesmal ohne Kartoffel“, sagst du. Für das Quietschen ziehst du einen Strich, so fein, dass Ruth die Nase fast aufs Blatt legen muss.',
+        'Ihr schreibt eure Namen unter die Karte und das Datum dazu. Ein Tropfen fällt genau auf die Jahreszahl. Ruth beugt sich noch einmal über deinen Strich. „Genau so leise, {name}. Jetzt stimmt’s.“'
       ]
     },
     message:{
       ...last, image:c=>c.has('q-sound')?'notebook':'letter', place:'Am Briefkasten', title:'Mit Ruths Hand geschrieben',
-      paragraphs:c=>[
-        'An einem Morgen im Januar findest du einen gefalteten Streifen im Briefkasten. Er ist so schmal, dass er zwischen die beiden Hälften eurer Karte passt. Auf der Außenseite steht dein Name in Ruths Schrift.',
-        c.has('q-sound') ? '„{name}, hier ist mein Zeichen für den Keller. Ein kleines ? mit einem Strich als Fuß, sonst sieht es aus wie ein krummer Nagel. Wenn du selbst nicht weißt, was du hörst, kannst du es daneben malen. Wenn du bloß nicht weißt, was ICH gehört habe, frag mich. Ruth“' :
-          '„{name}, dreh den Streifen um und fahr mit dem Finger drüber. Fühlst du die zwei Buckel? Hab sie mit der Stricknadel ins Papier gedrückt. Der dicke ist fürs Tock am Schultor und der kleine fürs Tick. Jetzt kannst du meine Karte wirklich mit den Augen zu lesen. Für die Bäckerglocke muss mir noch was einfallen. Ruth“',
-        'Du probierst es am Küchentisch aus. Dann legst du den Streifen wieder lose in den Falz. Auf der Rückseite hat Ruth mit einem stumpfen Bleistift noch etwas dazugeschrieben. „Diesmal nicht mitten in den Rinnstein, bitte.“'
-      ]
+      letter,
+      paragraphs(c) {
+        const [front, back] = letter(c);
+        return [
+          'An einem Morgen im Januar findest du einen gefalteten Streifen im Briefkasten. Er ist so schmal, dass er zwischen die beiden Hälften eurer Karte passt. Auf der Außenseite steht dein Name in Ruths Schrift.',
+          front,
+          'Am Küchentisch legst du den Streifen neben Gretes gepunkteten Weg. Auf der Rückseite hat Ruth mit einem stumpfen Bleistift noch etwas dazugeschrieben.',
+          back
+        ];
+      }
     },
     alone:{
       ...last, place:'Am Küchentisch', image:'notebook',title:'Die Stelle im Falz',
       paragraphs:c=>[
         c.has('keep-fold') ? 'An einem Nachmittag im Januar nimmst du das Heft wieder aus der Schublade. Seit eurem Gespräch auf der Treppe liegt es bei dir. Ihr habt nichts weiter verabredet.' : 'An einem Nachmittag im Januar suchst du ein sauberes Blatt. Unter den Schulheften liegt der kleine Bogen. Seit jenem Novembertag ist zwischen dir und Ruth keine Nachricht hin und her gegangen.',
-        c.has('mother-sound') ? 'Deine Mutter hört den Bleistift auf den Tisch fallen. Vom Herd aus macht sie dir den zweiten Schlag nach. Diesmal trifft sie ihn genau. Was ihr damals am Küchentisch ausprobiert habt, ist eure Erinnerung. Ruth war nicht dabei.' :
-          c.has('ask-list')||c.has('copy-date') ? 'Die Zeilen vom November sind mit der Feder geschrieben. Du erkennst noch den kleinen dunklen Klecks von der Pultkante. Das sind deine Sätze über die Schule. Daneben stehen Ruths alte Bleistiftzeichen.' : 'Du klappst die erste Seite auf. Der Falz ist an der Stelle dunkel geworden, an der der Bleistift sitzt. Auf der einen Seite deine Schrift, auf der anderen Ruths Hand, die beim Schreiben immer ein bisschen aufwärts lief.',
-        'Du fährst über die Stelle, an der du das Tor gezeichnet hast, und hörst Ruth noch einmal über deine Kartoffel lachen. Was sie heute auf die Karte setzen würde, weißt du nicht. Du faltest das Blatt auf den alten Kanten zusammen.'
+        c.has('mother-sound') ? 'Der Bleistift fällt auf die Tischplatte. Tock. Vom Herd her antwortet deine Mutter mit einem leisen Tick. Diesmal trifft sie es genau.' :
+          c.has('mother-private') ? 'Deine Mutter stellt zwei Tassen auf den Tisch. „Weißt du inzwischen, ob sich die Lehrerin von Ruth verabschiedet hat?“ Du schüttelst den Kopf. Die Milch in deiner Tasse zieht eine Haut.' :
+          c.has('ask-list')||c.has('copy-date') ? 'Die Zeilen vom November sind mit der Feder geschrieben. Du erkennst noch den kleinen dunklen Klecks von der Pultkante. Daneben stehen Ruths alte Bleistiftzeichen.' : 'Der Falz ist an der Stelle dunkel geworden, an der der Bleistift sitzt. Auf der einen Seite deine Schrift, auf der anderen Ruths, die beim Schreiben immer ein bisschen aufwärts lief.',
+        c.has('two-strokes') ? 'Du folgst Gretes gepunktetem Weg bis zu den beiden Strichen am Schultor. Der dünne Strich ist jetzt dunkler als der dicke. Du hast ihn im November nachgezogen.' : 'Du folgst Gretes gepunktetem Weg bis zu deinem dicken Punkt am Schultor. Jetzt, wo du ihn wieder siehst, hat er tatsächlich ein bisschen was von einer Kartoffel.',
+        'Neben der Bäckerei wäre noch Platz für Ruths Hoftor. Du hältst den Bleistift darüber. Wie klingt das eigentlich? Du legst ihn zurück in den Falz.'
       ]
     }
   }};

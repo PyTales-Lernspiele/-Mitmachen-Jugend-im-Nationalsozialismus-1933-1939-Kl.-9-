@@ -25,7 +25,7 @@ window.archiv = {
       institution: 'Office of the Historian · Foreign Relations of the United States',
       locator: 'Hugh Wilson an den US-Außenminister, Berlin, 10. November 1938, Telegramm Nr. 605. FRUS 1938, Band II, Dokument 319, S. 395–396, erster Absatz.',
       url: 'https://history.state.gov/historicaldocuments/frus1938v02/d319',
-      note: 'In den Novemberpogromen griffen Täter jüdische Menschen, Synagogen und Geschäfte an. Wilson meldete brennende Synagogen in Berlin und zertrümmerte Schaufenster. Er fragte, wieso die Polizei die Angriffe zuließ. Fünf Tage nach seinem Bericht ordnete der Reichserziehungsminister den Schulausschluss an.'
+      note: 'In den Novemberpogromen griffen Täter jüdische Menschen, Synagogen und Geschäfte an. Wilson meldete brennende Synagogen in Berlin und zertrümmerte Schaufenster. Er vermutete, die Polizei habe Anweisung erhalten, die Angriffe zu dulden. Fünf Tage nach seinem Bericht ordnete der Reichserziehungsminister den Schulausschluss an.'
     },
     {
       id: 'schulerlass',
@@ -63,14 +63,21 @@ window.archiv = {
   documents: [
     {
       source: 'telegramm', date: '8. Oktober 1938', title: 'Eine Botschaft meldet die Vorschrift',
-      excerpt: 'Sinngemäß aus dem Englischen: Das Reichsgesetzblatt vom 7. Oktober meldet eine neue Anordnung. Deutsche Jüdinnen und Juden müssen ihre Reisepässe abgeben. Ein Pass für Auslandsreisen wird wieder gültig, wenn die Behörde ihn besonders kennzeichnet. Das US-Generalkonsulat hat schon Pässe mit einem großen roten „J“ gesehen.',
-      meaning: 'Die Verordnung stammt vom 5. Oktober und wurde am 7. Oktober veröffentlicht. Am 8. Oktober berichtete Botschafter Wilson darüber aus Berlin.'
+      excerpt: 'Wilson berichtet auf Englisch, hier sinngemäß wiedergegeben. Laut einer Agenturmeldung ist die Verordnung im Reichsgesetzblatt vom 7. Oktober erschienen. Deutsche Jüdinnen und Juden müssen ihre Reisepässe abgeben. Ein Pass für Auslandsreisen wird wieder gültig, wenn die Behörde ihn besonders kennzeichnet. Das US-Generalkonsulat hat schon Pässe mit einem großen roten „J“ gesehen.',
+      meaning: 'Wilson konnte die Meldung über die Verordnung noch nicht im Gesetzblatt nachlesen. Sein Telegramm unterscheidet die Meldung der Nachrichtenagentur von den Beobachtungen des Konsulats.'
     },
     {
       source: 'pass', date: '14. Oktober 1938', title: 'Ein Stempel in Erich Neus Pass',
       excerpt: 'Beschreibung des Originals: Der Pass von Erich Neu wurde am 5. September 1938 in Offenburg ausgestellt. Innen trägt er ein rotes „J“. Am Stempel steht ein zweites Datum: 14. Oktober 1938.',
       meaning: 'Als die Behörde den Pass kennzeichnete, war er schon über einen Monat alt. Der Stempel belegt die Umsetzung für diesen Pass. Er verrät nichts darüber, was Neu an diesem Tag sagte oder empfand.'
     }
+  ],
+  timeline: [
+    ['5. September', 'In Offenburg wird der Pass für Erich Neu ausgestellt.'],
+    ['5. Oktober', 'Das Reichsinnenministerium erlässt die Passverordnung.'],
+    ['7. Oktober', 'Die Verordnung erscheint im Reichsgesetzblatt.'],
+    ['8. Oktober', 'Wilson berichtet von bereits gekennzeichneten Pässen.'],
+    ['14. Oktober', 'Dieses Datum trägt der Stempel in Neus Pass.']
   ],
   question: 'An welchem Datum lässt sich die Kennzeichnung für Erich Neus eigenen Pass belegen?',
   answers: [
